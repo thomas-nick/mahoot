@@ -880,6 +880,14 @@
   ],
   "addison-woodard": [
     {
+      "event": "The Eleventh Hour",
+      "event_key": "the-eleventh-hour",
+      "month": "Nov",
+      "place": 5,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "Throw Pink Women's Disc Golf Championship",
       "event_key": "throw-pink-women-s-disc-golf-championship",
       "month": "Oct",
@@ -1546,6 +1554,38 @@
   "aidan-hosler": [],
   "aidan-scott": [
     {
+      "event": "Throwmageddon XI",
+      "event_key": "throwmageddon-xi",
+      "month": "Nov",
+      "place": 2,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "Mountain Cove Hangout (Flex Start)",
+      "event_key": "mountain-cove-hangout-flex-start",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Five Dolla Flex @ The Sinks",
+      "event_key": "five-dolla-flex-the-sinks",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "2026 Honoring the Sacrifice Disc Golf Tournament Presented by Chi",
+      "event_key": "2026-honoring-the-sacrifice-disc-golf-tournament",
+      "month": "Nov",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "Wicked Woodpecker 2026 Presented by Good Throw Disc",
       "event_key": "wicked-woodpecker-2026-presented-by-good-throw-d",
       "month": "Oct",
@@ -2162,6 +2202,22 @@
   ],
   "alden-harris": [
     {
+      "event": "Throwmageddon XI",
+      "event_key": "throwmageddon-xi",
+      "month": "Nov",
+      "place": 4,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "Visit Bainbridge Presents Reckoning on the River Fallout - Sponso",
+      "event_key": "visit-bainbridge-presents-reckoning-on-the-river",
+      "month": "Nov",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "Liberty Open presented by DISCRAFT (Bud Kelley)",
       "event_key": "liberty-open-presented-by-discraft-bud-kelley",
       "month": "Oct",
@@ -2438,6 +2494,14 @@
   ],
   "alex-anderson": [],
   "alex-banning": [
+    {
+      "event": "Maverick DG: Maverick Disc Golf Championship sponsored by Innova",
+      "event_key": "maverick-dg-maverick-disc-golf-championship-spon",
+      "month": "Nov",
+      "place": 19,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "UnderPar presents the 2026 Fall Harvest",
       "event_key": "underpar-presents-the-2026-fall-harvest",
@@ -4207,6 +4271,22 @@
   ],
   "andrew-marwede": [
     {
+      "event": "2026 Jacksonville Open Sponsored by Dynamic Discs",
+      "event_key": "2026-jacksonville-open-sponsored-by-dynamic-disc",
+      "month": "Nov",
+      "place": 2,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "The 2026 Lake County Trailblazer Sponsored by Dynamic Discs",
+      "event_key": "the-2026-lake-county-trailblazer-sponsored-by-dy",
+      "month": "Nov",
+      "place": 2,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "DGPT - JomezPro Series Finale - Cactus Rock",
       "event_key": "jomezpro-series-finale-cactus-rock",
       "month": "Nov",
@@ -4466,6 +4546,14 @@
   ],
   "andrew-miranda": [
     {
+      "event": "Five Sisters Fall Open 2026",
+      "event_key": "five-sisters-fall-open-2026",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "2026 United States Disc Golf Championship",
       "event_key": "2026-united-states-disc-golf-championship",
       "month": "Oct",
@@ -4676,6 +4764,22 @@
     }
   ],
   "andrew-presnell": [
+    {
+      "event": "Maverick DG: Maverick Disc Golf Championship sponsored by Innova",
+      "event_key": "maverick-dg-maverick-disc-golf-championship-spon",
+      "month": "Nov",
+      "place": 4,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "Nevada Open sponsored by Prodigy Discs",
+      "event_key": "nevada-open-sponsored-by-prodigy-discs",
+      "month": "Nov",
+      "place": 5,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "Elephant & Castle presents: The 7th Ozarks Dam Open Powered by Li",
       "event_key": "elephant-castle-presents-the-7th-ozarks-dam-open",
@@ -5470,6 +5574,14 @@
       "place": 23,
       "tier": "NT",
       "tour": "DGPT"
+    },
+    {
+      "event": "WFDF World Team Disc Golf Championships - 2026 - Teams/Players",
+      "event_key": "wfdf-world-team-disc-golf-championships-2026-tea",
+      "month": "Sep",
+      "place": 1,
+      "tier": "XA",
+      "tour": ""
     },
     {
       "event": "2026 PDGA Professional Disc Golf World Championships presented by",
@@ -7209,6 +7321,14 @@
   ],
   "austin-turner": [
     {
+      "event": "2026 Innova Discs Myrtle Beach Open",
+      "event_key": "2026-innova-discs-myrtle-beach-open",
+      "month": "Nov",
+      "place": 22,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "DGPT Playoffs - DGPT Powerball Cup",
       "event_key": "playoffs-dgpt-powerball-cup",
       "month": "Oct",
@@ -7653,6 +7773,14 @@
   ],
   "ben-holding": [
     {
+      "event": "2026 Charleston Classic Supported by Innova",
+      "event_key": "2026-charleston-classic-supported-by-innova",
+      "month": "Nov",
+      "place": 3,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "DGPT - JomezPro Series Finale - Cactus Rock",
       "event_key": "jomezpro-series-finale-cactus-rock",
       "month": "Nov",
@@ -7698,6 +7826,14 @@
       "month": "Sep",
       "place": 15,
       "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "WFDF World Team Disc Golf Championships - 2026 - Teams/Players",
+      "event_key": "wfdf-world-team-disc-golf-championships-2026-tea",
+      "month": "Sep",
+      "place": 4,
+      "tier": "XA",
       "tour": ""
     },
     {
@@ -7887,6 +8023,14 @@
     }
   ],
   "benjamin-appel": [
+    {
+      "event": "7th Annual Flickin' for Fido",
+      "event_key": "7th-annual-flickin-for-fido",
+      "month": "Nov",
+      "place": 4,
+      "tier": "XC",
+      "tour": ""
+    },
     {
       "event": "The 45th Conrad Weiser Open- Pro Day",
       "event_key": "the-45th-conrad-weiser-open-pro-day",
@@ -9998,6 +10142,30 @@
   ],
   "braeden-sides": [
     {
+      "event": "2026 Jacksonville Open Sponsored by Dynamic Discs",
+      "event_key": "2026-jacksonville-open-sponsored-by-dynamic-disc",
+      "month": "Nov",
+      "place": 1,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "2026 Charleston Classic Supported by Innova",
+      "event_key": "2026-charleston-classic-supported-by-innova",
+      "month": "Nov",
+      "place": 5,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "2026 Innova Discs Myrtle Beach Open",
+      "event_key": "2026-innova-discs-myrtle-beach-open",
+      "month": "Nov",
+      "place": 11,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "Hub City Halloween Open presented by Great Courses of South Carol",
       "event_key": "hub-city-halloween-open-presented-by-great-cours",
       "month": "Oct",
@@ -11323,6 +11491,14 @@
     }
   ],
   "calvin-heimburg": [
+    {
+      "event": "Las Vegas Challenge presented by Innova",
+      "event_key": "las-vegas-challenge-presented-by-innova",
+      "month": "Nov",
+      "place": 3,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "DGPT Playoffs - DGPT Powerball Cup",
       "event_key": "playoffs-dgpt-powerball-cup",
@@ -12896,6 +13072,14 @@
   ],
   "cassandra-lioi": [
     {
+      "event": "Make Her Marker Palooza - Queen of the NorthEast Finale",
+      "event_key": "make-her-marker-palooza-queen-of-the-northeast-f",
+      "month": "Nov",
+      "place": 5,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "2026 Innova Discs Myrtle Beach Open",
       "event_key": "2026-innova-discs-myrtle-beach-open",
       "month": "Nov",
@@ -13326,6 +13510,14 @@
       "tour": ""
     },
     {
+      "event": "Big Rip Flex - Eagles Landing",
+      "event_key": "big-rip-flex-eagles-landing",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "5th Annual Mississippi Disc Golf Hall of Fame Classic",
       "event_key": "5th-annual-mississippi-disc-golf-hall-of-fame-cl",
       "month": "Oct",
@@ -13513,6 +13705,14 @@
     }
   ],
   "chandler-kramer": [
+    {
+      "event": "2026 Innova Discs Myrtle Beach Open",
+      "event_key": "2026-innova-discs-myrtle-beach-open",
+      "month": "Nov",
+      "place": 3,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "Hub City Halloween Open presented by Great Courses of South Carol",
       "event_key": "hub-city-halloween-open-presented-by-great-cours",
@@ -13788,6 +13988,30 @@
     }
   ],
   "chandler-reigh": [
+    {
+      "event": "2026 Jacksonville Open Sponsored by Dynamic Discs",
+      "event_key": "2026-jacksonville-open-sponsored-by-dynamic-disc",
+      "month": "Nov",
+      "place": 3,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "2026 Charleston Classic Supported by Innova",
+      "event_key": "2026-charleston-classic-supported-by-innova",
+      "month": "Nov",
+      "place": 3,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "2026 Innova Discs Myrtle Beach Open",
+      "event_key": "2026-innova-discs-myrtle-beach-open",
+      "month": "Nov",
+      "place": 6,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "Hub City Halloween Open presented by Great Courses of South Carol",
       "event_key": "hub-city-halloween-open-presented-by-great-cours",
@@ -14993,6 +15217,30 @@
   ],
   "clay-edwards": [
     {
+      "event": "2026 Jacksonville Open Sponsored by Dynamic Discs",
+      "event_key": "2026-jacksonville-open-sponsored-by-dynamic-disc",
+      "month": "Nov",
+      "place": 5,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "2026 Charleston Classic Supported by Innova",
+      "event_key": "2026-charleston-classic-supported-by-innova",
+      "month": "Nov",
+      "place": 10,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "2026 Innova Discs Myrtle Beach Open",
+      "event_key": "2026-innova-discs-myrtle-beach-open",
+      "month": "Nov",
+      "place": 11,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "Hub City Halloween Open presented by Great Courses of South Carol",
       "event_key": "hub-city-halloween-open-presented-by-great-cours",
       "month": "Oct",
@@ -15315,6 +15563,38 @@
   "colby-jones": [],
   "colby-schefers": [
     {
+      "event": "The Carolina Collegiate Championships sponsored by Discmania, Yee",
+      "event_key": "the-carolina-collegiate-championships-sponsored-",
+      "month": "Nov",
+      "place": 3,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
+      "event": "The Carolina Collegiate Championships sponsored by Discmania, Yee",
+      "event_key": "the-carolina-collegiate-championships-sponsored-",
+      "month": "Nov",
+      "place": 29,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
+      "event": "49er Showdown - Teams",
+      "event_key": "49er-showdown-teams",
+      "month": "Nov",
+      "place": 1,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
+      "event": "49er Showdown - Singles",
+      "event_key": "49er-showdown-singles",
+      "month": "Nov",
+      "place": 12,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
       "event": "DGPT - JomezPro Series Finale - Cactus Rock",
       "event_key": "jomezpro-series-finale-cactus-rock",
       "month": "Nov",
@@ -15339,18 +15619,18 @@
       "tour": ""
     },
     {
-      "event": "Tar Heel Collegiate Classic 5 - Singles",
-      "event_key": "tar-heel-collegiate-classic-5-singles",
-      "month": "Sep",
-      "place": 4,
-      "tier": "XC",
-      "tour": ""
-    },
-    {
       "event": "Tar Heel Collegiate Classic 5 - Team",
       "event_key": "tar-heel-collegiate-classic-5-team",
       "month": "Sep",
       "place": 2,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
+      "event": "Tar Heel Collegiate Classic 5 - Singles",
+      "event_key": "tar-heel-collegiate-classic-5-singles",
+      "month": "Sep",
+      "place": 4,
       "tier": "XC",
       "tour": ""
     },
@@ -15476,6 +15756,14 @@
     }
   ],
   "cole-redalen": [
+    {
+      "event": "Las Vegas Challenge presented by Innova",
+      "event_key": "las-vegas-challenge-presented-by-innova",
+      "month": "Nov",
+      "place": 8,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "DGPT Playoffs - DGPT Powerball Cup",
       "event_key": "playoffs-dgpt-powerball-cup",
@@ -15679,6 +15967,38 @@
     }
   ],
   "colin-bryant": [
+    {
+      "event": "Cap Sante Challenge - MPO, FPO, MA1, FA1",
+      "event_key": "cap-sante-challenge-mpo-fpo-ma1-fa1",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Mid-American CDG Regional - Team",
+      "event_key": "mid-american-cdg-regional-team",
+      "month": "Nov",
+      "place": 1,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
+      "event": "Mid-American CDG Regional - Singles",
+      "event_key": "mid-american-cdg-regional-singles",
+      "month": "Nov",
+      "place": 1,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
+      "event": "Nevada Open sponsored by Prodigy Discs",
+      "event_key": "nevada-open-sponsored-by-prodigy-discs",
+      "month": "Nov",
+      "place": 1,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "14th Great Lakes Collegiate Regional Championship - Singles",
       "event_key": "14th-great-lakes-collegiate-regional-championshi",
@@ -16703,6 +17023,22 @@
     }
   ],
   "corey-ellis": [
+    {
+      "event": "The Fight Round 9",
+      "event_key": "the-fight-round-9",
+      "month": "Nov",
+      "place": 1,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "29th Annual Colonial Fall Colors - All Pro and MA1/MA40 sponsored",
+      "event_key": "29th-annual-colonial-fall-colors-all-pro-and-ma1",
+      "month": "Nov",
+      "place": 1,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "Hub City Halloween Open presented by Great Courses of South Carol",
       "event_key": "hub-city-halloween-open-presented-by-great-cours",
@@ -17940,6 +18276,14 @@
     }
   ],
   "daniel-umbarger": [
+    {
+      "event": "GCDGA Presents A Day @ Lincoln Ridge/Banklick",
+      "event_key": "gcdga-presents-a-day-lincoln-ridge-banklick",
+      "month": "Nov",
+      "place": 5,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "DGPT - LWS Open at Idlewild",
       "event_key": "lws-open-at-idlewild",
@@ -19743,6 +20087,30 @@
   ],
   "dylan-capaccioli": [
     {
+      "event": "Muldoon Turkey Shoot Sponsored by Dynamic Discs",
+      "event_key": "muldoon-turkey-shoot-sponsored-by-dynamic-discs",
+      "month": "Nov",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "Borderland Fall Finale",
+      "event_key": "borderland-fall-finale",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Apple Harvest at Meadowbrook Orchards",
+      "event_key": "apple-harvest-at-meadowbrook-orchards",
+      "month": "Oct",
+      "place": 3,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "2026 Friday Flex Tournament at Meadowbrook Fall Series 2 of 3",
       "event_key": "2026-friday-flex-tournament-at-meadowbrook-fall-",
       "month": "Oct",
@@ -20231,6 +20599,14 @@
     }
   ],
   "eden-fornoff": [
+    {
+      "event": "Chill Brook (Flex Start)",
+      "event_key": "chill-brook-flex-start",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "The Winter Warmer 2026",
       "event_key": "the-winter-warmer-2026",
@@ -20897,6 +21273,14 @@
   ],
   "eli-swansen": [
     {
+      "event": "Rollin Ridge Open PDGA B Tier",
+      "event_key": "rollin-ridge-open-pdga-b-tier",
+      "month": "Nov",
+      "place": 4,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "DGPT - JomezPro Series Finale - Cactus Rock",
       "event_key": "jomezpro-series-finale-cactus-rock",
       "month": "Nov",
@@ -21416,6 +21800,30 @@
   ],
   "elias-nordberg": [],
   "eliezra-midtlyng": [
+    {
+      "event": "2026 Jacksonville Open Sponsored by Dynamic Discs",
+      "event_key": "2026-jacksonville-open-sponsored-by-dynamic-disc",
+      "month": "Nov",
+      "place": 1,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "2026 Charleston Classic Supported by Innova",
+      "event_key": "2026-charleston-classic-supported-by-innova",
+      "month": "Nov",
+      "place": 1,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "2026 Innova Discs Myrtle Beach Open",
+      "event_key": "2026-innova-discs-myrtle-beach-open",
+      "month": "Nov",
+      "place": 7,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "Hub City Halloween Open presented by Great Courses of South Carol",
       "event_key": "hub-city-halloween-open-presented-by-great-cours",
@@ -25567,6 +25975,14 @@
   ],
   "evan-scott": [
     {
+      "event": "2026 Innova Discs Myrtle Beach Open",
+      "event_key": "2026-innova-discs-myrtle-beach-open",
+      "month": "Nov",
+      "place": 7,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "Hub City Halloween Open presented by Great Courses of South Carol",
       "event_key": "hub-city-halloween-open-presented-by-great-cours",
       "month": "Oct",
@@ -25793,6 +26209,14 @@
     }
   ],
   "evan-smith": [
+    {
+      "event": "2026 Innova Discs Myrtle Beach Open",
+      "event_key": "2026-innova-discs-myrtle-beach-open",
+      "month": "Nov",
+      "place": 1,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "Down East Players Cup",
       "event_key": "down-east-players-cup",
@@ -26492,6 +26916,14 @@
     }
   ],
   "ezra-robinson": [
+    {
+      "event": "Throwmageddon XI",
+      "event_key": "throwmageddon-xi",
+      "month": "Nov",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "Hub City Halloween Open presented by Great Courses of South Carol",
       "event_key": "hub-city-halloween-open-presented-by-great-cours",
@@ -27713,6 +28145,14 @@
   ],
   "gage-johnson": [],
   "gannon-buhr": [
+    {
+      "event": "Las Vegas Challenge presented by Innova",
+      "event_key": "las-vegas-challenge-presented-by-innova",
+      "month": "Nov",
+      "place": 2,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "DGPT Playoffs - DGPT Powerball Cup",
       "event_key": "playoffs-dgpt-powerball-cup",
@@ -30443,6 +30883,14 @@
   ],
   "harper-thompson": [
     {
+      "event": "20th Rutherford Anniversary powered by Innova and Moody Excavatin",
+      "event_key": "20th-rutherford-anniversary-powered-by-innova-an",
+      "month": "Nov",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "DGPT - JomezPro Series Finale - Cactus Rock",
       "event_key": "jomezpro-series-finale-cactus-rock",
       "month": "Nov",
@@ -30724,6 +31172,14 @@
     }
   ],
   "harry-chace": [
+    {
+      "event": "6th Annual Fort Washington Open",
+      "event_key": "6th-annual-fort-washington-open",
+      "month": "Nov",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "7th Annual Fox Bite Open at Willow Valley",
       "event_key": "7th-annual-fox-bite-open-at-willow-valley",
@@ -34369,6 +34825,30 @@
   ],
   "jacob-courtis": [
     {
+      "event": "The EoS Fitness Fall Classic",
+      "event_key": "the-eos-fitness-fall-classic",
+      "month": "Nov",
+      "place": 9,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "Las Vegas Challenge presented by Innova",
+      "event_key": "las-vegas-challenge-presented-by-innova",
+      "month": "Nov",
+      "place": 15,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "Throwvember 2026 (CDGS event #13 - Presented by Innova)",
+      "event_key": "throwvember-2026-cdgs-event-13-presented-by-inno",
+      "month": "Nov",
+      "place": 10,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "Las Vegas Halloween Classic 2026",
       "event_key": "las-vegas-halloween-classic-2026",
       "month": "Oct",
@@ -34383,6 +34863,14 @@
       "place": 71,
       "tier": "NT",
       "tour": "DGPT"
+    },
+    {
+      "event": "2026 Huntington Beach End of Summer Thursday Flex Start Series",
+      "event_key": "2026-huntington-beach-end-of-summer-thursday-fle",
+      "month": "Aug",
+      "place": 15,
+      "tier": "L",
+      "tour": ""
     },
     {
       "event": "The Challenge @ Reidy Creek (2026), Presented by Innova Disc Golf",
@@ -34516,6 +35004,14 @@
   ],
   "jacquelyn-delude": [],
   "jaden-rye": [
+    {
+      "event": "Las Vegas Challenge presented by Innova",
+      "event_key": "las-vegas-challenge-presented-by-innova",
+      "month": "Nov",
+      "place": 3,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "DGPT Playoffs - DGPT Powerball Cup",
       "event_key": "playoffs-dgpt-powerball-cup",
@@ -34832,6 +35328,14 @@
   ],
   "jaime-velasquez": [],
   "jake-hebenheimer": [
+    {
+      "event": "Nevada Open sponsored by Prodigy Discs",
+      "event_key": "nevada-open-sponsored-by-prodigy-discs",
+      "month": "Nov",
+      "place": 3,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "Holts Hallows '26 Supported by Innova",
       "event_key": "holts-hallows-26-supported-by-innova",
@@ -35181,6 +35685,14 @@
     }
   ],
   "jake-monn": [
+    {
+      "event": "2026 Innova Discs Myrtle Beach Open",
+      "event_key": "2026-innova-discs-myrtle-beach-open",
+      "month": "Nov",
+      "place": 13,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "Hub City Halloween Open presented by Great Courses of South Carol",
       "event_key": "hub-city-halloween-open-presented-by-great-cours",
@@ -36187,6 +36699,14 @@
   ],
   "jamie-kiep": [
     {
+      "event": "The 16th Annual Valdosta Open",
+      "event_key": "the-16th-annual-valdosta-open",
+      "month": "Nov",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "Climo Open at the Big Rip (DGPT Q-Series)",
       "event_key": "climo-open-at-the-big-rip-dgpt-q-series",
       "month": "Nov",
@@ -36208,6 +36728,14 @@
       "month": "Oct",
       "place": 1,
       "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "Josh Franklin Memorial Flex start",
+      "event_key": "josh-franklin-memorial-flex-start",
+      "month": "Oct",
+      "place": 1,
+      "tier": "C",
       "tour": ""
     },
     {
@@ -36946,6 +37474,38 @@
     }
   ],
   "jasper-tyll": [
+    {
+      "event": "The Carolina Collegiate Championships sponsored by Discmania, Yee",
+      "event_key": "the-carolina-collegiate-championships-sponsored-",
+      "month": "Nov",
+      "place": 1,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
+      "event": "The Carolina Collegiate Championships sponsored by Discmania, Yee",
+      "event_key": "the-carolina-collegiate-championships-sponsored-",
+      "month": "Nov",
+      "place": 1,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
+      "event": "49er Showdown - Teams",
+      "event_key": "49er-showdown-teams",
+      "month": "Nov",
+      "place": 2,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
+      "event": "49er Showdown - Singles",
+      "event_key": "49er-showdown-singles",
+      "month": "Nov",
+      "place": 3,
+      "tier": "XC",
+      "tour": ""
+    },
     {
       "event": "2026 Innova Discs Myrtle Beach Open",
       "event_key": "2026-innova-discs-myrtle-beach-open",
@@ -38142,6 +38702,14 @@
   ],
   "jeremy-koling": [
     {
+      "event": "Ledgestone Presents: The 2026 UNC Children's Hospital NICU Fundra",
+      "event_key": "ledgestone-presents-the-2026-unc-children-s-hosp",
+      "month": "Nov",
+      "place": 9,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
       "event": "2026 United States Disc Golf Championship",
       "event_key": "2026-united-states-disc-golf-championship",
       "month": "Oct",
@@ -38249,6 +38817,22 @@
   ],
   "jesse-henderson": [],
   "jesse-longenecker": [
+    {
+      "event": "The Carolina Collegiate Championships sponsored by Discmania, Yee",
+      "event_key": "the-carolina-collegiate-championships-sponsored-",
+      "month": "Nov",
+      "place": 7,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
+      "event": "The Carolina Collegiate Championships sponsored by Discmania, Yee",
+      "event_key": "the-carolina-collegiate-championships-sponsored-",
+      "month": "Nov",
+      "place": 4,
+      "tier": "XC",
+      "tour": ""
+    },
     {
       "event": "4th Annual EMU Royals Fall Classic presented by Treemagnets - Tea",
       "event_key": "4th-annual-emu-royals-fall-classic-presented-by-",
@@ -40511,6 +41095,14 @@
   ],
   "jordan-lynds": [
     {
+      "event": "The 2026 Lake County Trailblazer Sponsored by Dynamic Discs",
+      "event_key": "the-2026-lake-county-trailblazer-sponsored-by-dy",
+      "month": "Nov",
+      "place": 1,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "2026 BDGA Open Presented by Jesse's Sports Bar & Grill Powered by",
       "event_key": "2026-bdga-open-presented-by-jesse-s-sports-bar-g",
       "month": "Oct",
@@ -40732,6 +41324,14 @@
     }
   ],
   "joseph-anderson": [
+    {
+      "event": "The 2026 Lake County Trailblazer Sponsored by Dynamic Discs",
+      "event_key": "the-2026-lake-county-trailblazer-sponsored-by-dy",
+      "month": "Nov",
+      "place": 3,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "2026 Flying Eye Open supported by Innova",
       "event_key": "2026-flying-eye-open-supported-by-innova",
@@ -41584,6 +42184,14 @@
     }
   ],
   "justin-rosak": [
+    {
+      "event": "The Yetter",
+      "event_key": "the-yetter",
+      "month": "Nov",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "2026 Philadelphia Disc Golf Open - Sponsored by Dynamic Discs - P",
       "event_key": "2026-philadelphia-disc-golf-open-sponsored-by-dy",
@@ -46470,6 +47078,14 @@
   ],
   "levi-stout": [
     {
+      "event": "Moonbase Twizel XII 2026",
+      "event_key": "moonbase-twizel-xii-2026",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "Moturoa Open 2026 - NZDG South Island Championship",
       "event_key": "moturoa-open-2026-nzdg-south-island-championship",
       "month": "Oct",
@@ -47153,6 +47769,14 @@
   ],
   "lisa-fajkus": [
     {
+      "event": "The Wildflower Women's Open - WFDGT 2026 Season Finale",
+      "event_key": "the-wildflower-women-s-open-wfdgt-2026-season-fi",
+      "month": "Nov",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "DGPT Playoffs - MVP Open x OTB",
       "event_key": "playoffs-mvp-open-x-otb",
       "month": "Sep",
@@ -47479,6 +48103,22 @@
     }
   ],
   "logan-weiss": [
+    {
+      "event": "2026 Jacksonville Open Sponsored by Dynamic Discs",
+      "event_key": "2026-jacksonville-open-sponsored-by-dynamic-disc",
+      "month": "Nov",
+      "place": 17,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "Jeff Foltz and Darren James & Associates LPT Realty Present: Autu",
+      "event_key": "jeff-foltz-and-darren-james-associates-lpt-realt",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "Climo Open at the Big Rip (DGPT Q-Series)",
       "event_key": "climo-open-at-the-big-rip-dgpt-q-series",
@@ -47869,6 +48509,22 @@
     }
   ],
   "lucas-oberholtzerhess": [
+    {
+      "event": "6th Annual Fort Washington Open",
+      "event_key": "6th-annual-fort-washington-open",
+      "month": "Nov",
+      "place": 2,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "29th Annual Colonial Fall Colors - All Pro and MA1/MA40 sponsored",
+      "event_key": "29th-annual-colonial-fall-colors-all-pro-and-ma1",
+      "month": "Nov",
+      "place": 2,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "Hub City Halloween Open presented by Great Courses of South Carol",
       "event_key": "hub-city-halloween-open-presented-by-great-cours",
@@ -48510,6 +49166,14 @@
     }
   ],
   "luke-taylor": [
+    {
+      "event": "2026 Kick out the Yams",
+      "event_key": "2026-kick-out-the-yams",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "DGPT Playoffs - DGPT Powerball Cup",
       "event_key": "playoffs-dgpt-powerball-cup",
@@ -50854,6 +51518,14 @@
   ],
   "mason-ford": [
     {
+      "event": "Third Coast Memorial",
+      "event_key": "third-coast-memorial",
+      "month": "Nov",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "Ty Machado BBQ and Disc Golf Memorial",
       "event_key": "ty-machado-bbq-and-disc-golf-memorial",
       "month": "Oct",
@@ -51831,6 +52503,14 @@
   "matt-doughten": [],
   "matt-hammersten": [
     {
+      "event": "The Fight Round 9",
+      "event_key": "the-fight-round-9",
+      "month": "Nov",
+      "place": 3,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "Seneca Creek Soiree - Pros and MA1",
       "event_key": "seneca-creek-soiree-pros-and-ma1",
       "month": "Oct",
@@ -52469,6 +53149,30 @@
     }
   ],
   "matthew-blakely": [
+    {
+      "event": "Crossover Fall Fling - Heritage Hustle 2026 (#422)",
+      "event_key": "crossover-fall-fling-heritage-hustle-2026-422",
+      "month": "Nov",
+      "place": 3,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Crossover Masters Championship 2026",
+      "event_key": "crossover-masters-championship-2026",
+      "month": "Nov",
+      "place": 2,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "GCDGA Presents A Day @ Lincoln Ridge/Banklick",
+      "event_key": "gcdga-presents-a-day-lincoln-ridge-banklick",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "Crosssover Fall Fling - Osage Grove 2026",
       "event_key": "crosssover-fall-fling-osage-grove-2026",
@@ -53971,6 +54675,14 @@
   ],
   "micah-groth": [
     {
+      "event": "Throwmageddon XI",
+      "event_key": "throwmageddon-xi",
+      "month": "Nov",
+      "place": 5,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "Hub City Halloween Open presented by Great Courses of South Carol",
       "event_key": "hub-city-halloween-open-presented-by-great-cours",
       "month": "Oct",
@@ -55247,6 +55959,22 @@
   ],
   "mj-gager": [
     {
+      "event": "The Fight Round 9",
+      "event_key": "the-fight-round-9",
+      "month": "Nov",
+      "place": 1,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "2026 Innova Discs Myrtle Beach Open",
+      "event_key": "2026-innova-discs-myrtle-beach-open",
+      "month": "Nov",
+      "place": 1,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "Hub City Halloween Open presented by Great Courses of South Carol",
       "event_key": "hub-city-halloween-open-presented-by-great-cours",
       "month": "Oct",
@@ -55408,6 +56136,14 @@
     }
   ],
   "morgan-lynds": [
+    {
+      "event": "The 2026 Lake County Trailblazer Sponsored by Dynamic Discs",
+      "event_key": "the-2026-lake-county-trailblazer-sponsored-by-dy",
+      "month": "Nov",
+      "place": 2,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "2026 BDGA Open Presented by Jesse's Sports Bar & Grill Powered by",
       "event_key": "2026-bdga-open-presented-by-jesse-s-sports-bar-g",
@@ -58459,6 +59195,22 @@
     }
   ],
   "nina-bennett": [
+    {
+      "event": "Busler\u2019s Disc Golf Pro Shop Presents The 22nd Annual Pumpkin Sh",
+      "event_key": "busler-s-disc-golf-pro-shop-presents-the-22nd-an",
+      "month": "Nov",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "Crush Friday Flex #7 - PSO Warm Up",
+      "event_key": "crush-friday-flex-7-pso-warm-up",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "Chains on the Links XIII - Sponsored by Dynamic Discs",
       "event_key": "chains-on-the-links-xiii-sponsored-by-dynamic-di",
@@ -62651,6 +63403,14 @@
   ],
   "raven-newsom": [
     {
+      "event": "The Fight Round 9",
+      "event_key": "the-fight-round-9",
+      "month": "Nov",
+      "place": 2,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "I81DGS - 26th Shenandoah SHAG PRO/MA1/MA40 - ODDS#16",
       "event_key": "i81dgs-26th-shenandoah-shag-pro-ma1-ma40-odds-16",
       "month": "Nov",
@@ -62893,6 +63653,14 @@
     }
   ],
   "rebecca-cox": [
+    {
+      "event": "2026 Innova Discs Myrtle Beach Open",
+      "event_key": "2026-innova-discs-myrtle-beach-open",
+      "month": "Nov",
+      "place": 4,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "Throw Pink Women's Disc Golf Championship",
       "event_key": "throw-pink-women-s-disc-golf-championship",
@@ -64816,6 +65584,14 @@
   "ryan-clark-1": [],
   "ryan-hahn": [
     {
+      "event": "Ledgestone Presents: The 2026 UNC Children's Hospital NICU Fundra",
+      "event_key": "ledgestone-presents-the-2026-unc-children-s-hosp",
+      "month": "Nov",
+      "place": 6,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
       "event": "2026 Innova Discs Myrtle Beach Open",
       "event_key": "2026-innova-discs-myrtle-beach-open",
       "month": "Nov",
@@ -66408,6 +67184,14 @@
     }
   ],
   "sarah-hokom": [
+    {
+      "event": "2026 Charleston Classic Supported by Innova",
+      "event_key": "2026-charleston-classic-supported-by-innova",
+      "month": "Nov",
+      "place": 2,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "2026 Innova Discs Myrtle Beach Open",
       "event_key": "2026-innova-discs-myrtle-beach-open",
@@ -71761,6 +72545,22 @@
   ],
   "thunder-schultz": [
     {
+      "event": "2026 Jacksonville Open Sponsored by Dynamic Discs",
+      "event_key": "2026-jacksonville-open-sponsored-by-dynamic-disc",
+      "month": "Nov",
+      "place": 15,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "The 2026 Lake County Trailblazer Sponsored by Dynamic Discs",
+      "event_key": "the-2026-lake-county-trailblazer-sponsored-by-dy",
+      "month": "Nov",
+      "place": 6,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "Climo Open at the Big Rip (DGPT Q-Series)",
       "event_key": "climo-open-at-the-big-rip-dgpt-q-series",
       "month": "Nov",
@@ -71930,6 +72730,22 @@
     }
   ],
   "tiger-borth": [
+    {
+      "event": "STLDGC Flex - Bluebird Park #10",
+      "event_key": "stldgc-flex-bluebird-park-10",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "La Belle Vie Friday Flex",
+      "event_key": "la-belle-vie-friday-flex",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "2026 ParfAit Open (Flex Start)",
       "event_key": "2026-parfait-open-flex-start",
@@ -73031,6 +73847,22 @@
     }
   ],
   "tony-moereiss": [
+    {
+      "event": "5th Annual Open @ Hilltop",
+      "event_key": "5th-annual-open-hilltop",
+      "month": "Nov",
+      "place": 5,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "2026 Buck Creek Fall Challenge",
+      "event_key": "2026-buck-creek-fall-challenge",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "3rd Annual Fall Brawl",
       "event_key": "3rd-annual-fall-brawl",
@@ -75140,6 +75972,14 @@
   ],
   "violet-main": [
     {
+      "event": "Oak Grove Appreciation Day",
+      "event_key": "oak-grove-appreciation-day",
+      "month": "Oct",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "DGPT - LWS Open at Idlewild",
       "event_key": "lws-open-at-idlewild",
       "month": "Sep",
@@ -75362,6 +76202,22 @@
   ],
   "woods-mccue": [],
   "wyatt-mahoney": [
+    {
+      "event": "2026 Innova Discs Myrtle Beach Open",
+      "event_key": "2026-innova-discs-myrtle-beach-open",
+      "month": "Nov",
+      "place": 4,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "Apple Harvest at Meadowbrook Orchards",
+      "event_key": "apple-harvest-at-meadowbrook-orchards",
+      "month": "Oct",
+      "place": 2,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "2026 United States Disc Golf Championship",
       "event_key": "2026-united-states-disc-golf-championship",

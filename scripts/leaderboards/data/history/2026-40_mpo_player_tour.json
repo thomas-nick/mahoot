@@ -1,13 +1,13 @@
 {
   "division": "MPO",
   "week": "2026-40",
-  "saved_at": "2026-11-24T22:52:45.206165+00:00",
+  "saved_at": "2026-12-01T07:30:36.294888+00:00",
   "players": [
     {
       "slug": "gannon-buhr",
       "name": "Gannon Buhr",
       "tour_rank": 1,
-      "tour_weighted_points": 4542.5,
+      "tour_weighted_points": 4568.7,
       "dgpt_rank": 1,
       "wins": 13
     },
@@ -23,7 +23,7 @@
       "slug": "calvin-heimburg",
       "name": "Calvin Heimburg",
       "tour_rank": 3,
-      "tour_weighted_points": 2564.8,
+      "tour_weighted_points": 2584.0,
       "dgpt_rank": 3,
       "wins": 3
     },
@@ -68,9 +68,17 @@
       "wins": 2
     },
     {
+      "slug": "evan-smith",
+      "name": "Evan Smith",
+      "tour_rank": 9,
+      "tour_weighted_points": 1034.6,
+      "dgpt_rank": 26,
+      "wins": 5
+    },
+    {
       "slug": "silas-schultz",
       "name": "Silas Schultz",
-      "tour_rank": 9,
+      "tour_rank": 10,
       "tour_weighted_points": 1033.7,
       "dgpt_rank": 10,
       "wins": 2
@@ -78,18 +86,10 @@
     {
       "slug": "sullivan-tipton",
       "name": "Sullivan Tipton",
-      "tour_rank": 10,
+      "tour_rank": 11,
       "tour_weighted_points": 1030.8,
       "dgpt_rank": 7,
       "wins": 1
-    },
-    {
-      "slug": "evan-smith",
-      "name": "Evan Smith",
-      "tour_rank": 11,
-      "tour_weighted_points": 999.6,
-      "dgpt_rank": 26,
-      "wins": 4
     },
     {
       "slug": "ezra-robinson",
