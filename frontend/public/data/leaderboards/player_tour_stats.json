@@ -32,7 +32,7 @@
       "major_win": 400.0
     }
   },
-  "updated_at": "2026-12-01T07:28:53.164547+00:00",
+  "updated_at": "2026-12-02T11:28:56.337803+00:00",
   "divisions": {
     "MPO": {
       "division": "MPO",
@@ -14102,6 +14102,85 @@
           "tour_rank": 178
         },
         {
+          "slug": "owen-mccall",
+          "name": "Owen McCall",
+          "dgpt_rank": 442,
+          "manufacturer": "Unknown",
+          "dgpt_points": 3.0,
+          "dgpt_points_gain": 0.0,
+          "tour_weighted_points": 73.9,
+          "wins": 0,
+          "podiums": 0,
+          "top10": 6,
+          "tour_starts": 12,
+          "by_level": {
+            "major": {
+              "starts": 0,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 0.0
+            },
+            "elite": {
+              "starts": 1,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 7.5
+            },
+            "a_tier": {
+              "starts": 11,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 6,
+              "points": 66.4
+            }
+          },
+          "recent_results": [
+            {
+              "event_key": "2026-charleston-classic-supported-by-innova",
+              "event": "2026 Charleston Classic Supported by Innova",
+              "month": "Nov",
+              "place": 6,
+              "level": "a_tier",
+              "weighted_points": 7.0
+            },
+            {
+              "event_key": "2026-innova-discs-myrtle-beach-open",
+              "event": "2026 Innova Discs Myrtle Beach Open",
+              "month": "Nov",
+              "place": 5,
+              "level": "a_tier",
+              "weighted_points": 12.2
+            },
+            {
+              "event_key": "down-east-players-cup",
+              "event": "Down East Players Cup",
+              "month": "Oct",
+              "place": 7,
+              "level": "a_tier",
+              "weighted_points": 7.0
+            },
+            {
+              "event_key": "15th-annual-loco-open-pro",
+              "event": "15th Annual LoCo Open - Pro",
+              "month": "Oct",
+              "place": 5,
+              "level": "a_tier",
+              "weighted_points": 12.2
+            },
+            {
+              "event_key": "cadl-cary-present-the-2026-greater-raleigh-open-",
+              "event": "CADL & Cary Present: The 2026 Greater Raleigh Open (USDGC & ",
+              "month": "Jul",
+              "place": 17,
+              "level": "a_tier",
+              "weighted_points": 2.8
+            }
+          ],
+          "tour_rank": 179
+        },
+        {
           "slug": "daniel-pfaff",
           "name": "Daniel Pfaff",
           "dgpt_rank": 156,
@@ -14178,7 +14257,7 @@
               "weighted_points": 2.8
             }
           ],
-          "tour_rank": 179
+          "tour_rank": 180
         },
         {
           "slug": "axel-olson",
@@ -14257,7 +14336,7 @@
               "weighted_points": 26.2
             }
           ],
-          "tour_rank": 180
+          "tour_rank": 181
         },
         {
           "slug": "sam-dicarlo",
@@ -14336,7 +14415,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 181
+          "tour_rank": 182
         },
         {
           "slug": "micah-groth",
@@ -14407,7 +14486,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 182
+          "tour_rank": 183
         },
         {
           "slug": "jason-lawson",
@@ -14486,7 +14565,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 183
+          "tour_rank": 184
         },
         {
           "slug": "ture-valtonen",
@@ -14565,7 +14644,7 @@
               "weighted_points": 7.0
             }
           ],
-          "tour_rank": 184
+          "tour_rank": 185
         },
         {
           "slug": "kevin-fodrey",
@@ -14644,7 +14723,7 @@
               "weighted_points": 19.2
             }
           ],
-          "tour_rank": 185
+          "tour_rank": 186
         },
         {
           "slug": "corey-dryden",
@@ -14715,7 +14794,7 @@
               "weighted_points": 19.2
             }
           ],
-          "tour_rank": 186
+          "tour_rank": 187
         },
         {
           "slug": "roland-kur",
@@ -14794,7 +14873,7 @@
               "weighted_points": 7.0
             }
           ],
-          "tour_rank": 187
+          "tour_rank": 188
         },
         {
           "slug": "kirby-snyder",
@@ -14873,7 +14952,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 188
+          "tour_rank": 189
         },
         {
           "slug": "alexander-krause",
@@ -14948,85 +15027,6 @@
               "event": "Discraft's 303 Open Hosted by Visit Pueblo",
               "month": "May",
               "place": 6,
-              "level": "a_tier",
-              "weighted_points": 7.0
-            }
-          ],
-          "tour_rank": 189
-        },
-        {
-          "slug": "owen-mccall",
-          "name": "Owen McCall",
-          "dgpt_rank": 442,
-          "manufacturer": "Unknown",
-          "dgpt_points": 3.0,
-          "dgpt_points_gain": 0.0,
-          "tour_weighted_points": 66.9,
-          "wins": 0,
-          "podiums": 0,
-          "top10": 5,
-          "tour_starts": 11,
-          "by_level": {
-            "major": {
-              "starts": 0,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 0.0
-            },
-            "elite": {
-              "starts": 1,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 7.5
-            },
-            "a_tier": {
-              "starts": 10,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 5,
-              "points": 59.4
-            }
-          },
-          "recent_results": [
-            {
-              "event_key": "2026-innova-discs-myrtle-beach-open",
-              "event": "2026 Innova Discs Myrtle Beach Open",
-              "month": "Nov",
-              "place": 5,
-              "level": "a_tier",
-              "weighted_points": 12.2
-            },
-            {
-              "event_key": "down-east-players-cup",
-              "event": "Down East Players Cup",
-              "month": "Oct",
-              "place": 7,
-              "level": "a_tier",
-              "weighted_points": 7.0
-            },
-            {
-              "event_key": "15th-annual-loco-open-pro",
-              "event": "15th Annual LoCo Open - Pro",
-              "month": "Oct",
-              "place": 5,
-              "level": "a_tier",
-              "weighted_points": 12.2
-            },
-            {
-              "event_key": "cadl-cary-present-the-2026-greater-raleigh-open-",
-              "event": "CADL & Cary Present: The 2026 Greater Raleigh Open (USDGC & ",
-              "month": "Jul",
-              "place": 17,
-              "level": "a_tier",
-              "weighted_points": 2.8
-            },
-            {
-              "event_key": "crom-transmission-automotive-specialist-presents",
-              "event": "Crom Transmission & Automotive Specialist Presents The 6th A",
-              "month": "Jul",
-              "place": 9,
               "level": "a_tier",
               "weighted_points": 7.0
             }
@@ -30478,7 +30478,7 @@
           "month": "Nov",
           "level": "a_tier",
           "multiplier": 0.35,
-          "entries": 9,
+          "entries": 10,
           "winner": {
             "slug": "elijah-riderbrandt",
             "name": "Elijah Rider Brandt",

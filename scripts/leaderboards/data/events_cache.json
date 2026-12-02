@@ -33516,6 +33516,14 @@
   ],
   "ian-fredrickson": [
     {
+      "event": "Circle G 4 (A HOTT Points Event) - Supported by MINT",
+      "event_key": "circle-g-4-a-hott-points-event-supported-by-mint",
+      "month": "Nov",
+      "place": 4,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "Harvey Penick Fall Classic",
       "event_key": "harvey-penick-fall-classic",
       "month": "Oct",
@@ -42061,6 +42069,14 @@
       "month": "Oct",
       "place": 4,
       "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "Rocklin Fall Tags",
+      "event_key": "rocklin-fall-tags",
+      "month": "Sep",
+      "place": 1,
+      "tier": "L",
       "tour": ""
     },
     {
@@ -60982,6 +60998,14 @@
     }
   ],
   "owen-mccall": [
+    {
+      "event": "2026 Charleston Classic Supported by Innova",
+      "event_key": "2026-charleston-classic-supported-by-innova",
+      "month": "Nov",
+      "place": 6,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "2026 Innova Discs Myrtle Beach Open",
       "event_key": "2026-innova-discs-myrtle-beach-open",
