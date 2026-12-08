@@ -5699,6 +5699,22 @@
   ],
   "anthony-anselmo": [
     {
+      "event": "The Carolina Collegiate Championships sponsored by Discmania, Yee",
+      "event_key": "the-carolina-collegiate-championships-sponsored-",
+      "month": "Nov",
+      "place": 3,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
+      "event": "The Carolina Collegiate Championships sponsored by Discmania, Yee",
+      "event_key": "the-carolina-collegiate-championships-sponsored-",
+      "month": "Nov",
+      "place": 6,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
       "event": "2026 Innova Discs Myrtle Beach Open",
       "event_key": "2026-innova-discs-myrtle-beach-open",
       "month": "Nov",
@@ -11006,6 +11022,22 @@
   ],
   "caleb-joiner": [
     {
+      "event": "GTO 6 - Powered by INNOVA",
+      "event_key": "gto-6-powered-by-innova",
+      "month": "Nov",
+      "place": 3,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "SeaTac Slowdown 4 Presented by Emerald City Discs",
+      "event_key": "seatac-slowdown-4-presented-by-emerald-city-disc",
+      "month": "Nov",
+      "place": 3,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "Par for the Corpse 4 Presented by Emerald City Discs",
       "event_key": "par-for-the-corpse-4-presented-by-emerald-city-d",
       "month": "Oct",
@@ -15159,6 +15191,14 @@
   ],
   "christopher-meyer": [
     {
+      "event": "Cold Turkey XXI - All Divisions",
+      "event_key": "cold-turkey-xxi-all-divisions",
+      "month": "Nov",
+      "place": 6,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "WIIL Border Championship",
       "event_key": "wiil-border-championship",
       "month": "Oct",
@@ -16771,6 +16811,14 @@
     }
   ],
   "corbin-milchesky": [
+    {
+      "event": "Turkey Hangover",
+      "event_key": "turkey-hangover",
+      "month": "Nov",
+      "place": 2,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "Nevada Open sponsored by Prodigy Discs",
       "event_key": "nevada-open-sponsored-by-prodigy-discs",
@@ -19956,6 +20004,22 @@
     }
   ],
   "dustin-klein": [
+    {
+      "event": "Invasion of the Birdie Snatchers V presented by Innova",
+      "event_key": "invasion-of-the-birdie-snatchers-v-presented-by-",
+      "month": "Nov",
+      "place": 3,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Maverick DG: Maverick Disc Golf Championship sponsored by Innova",
+      "event_key": "maverick-dg-maverick-disc-golf-championship-spon",
+      "month": "Nov",
+      "place": 9,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "UnderPar presents the 2026 Fall Harvest",
       "event_key": "underpar-presents-the-2026-fall-harvest",
@@ -27161,6 +27225,14 @@
   "fleur-verberk": [],
   "florian-lingenhel": [
     {
+      "event": "\u00d6sterreichische Doubles Staatsmeisterschaften 2026",
+      "event_key": "sterreichische-doubles-staatsmeisterschaften-202",
+      "month": "Nov",
+      "place": 1,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
       "event": "\u00d6sterreichische Staatsmeisterschaften 2026 powered by Vulkanland",
       "event_key": "sterreichische-staatsmeisterschaften-2026-powere",
       "month": "Oct",
@@ -29064,6 +29136,14 @@
     }
   ],
   "gavin-bos": [
+    {
+      "event": "2026 SoCal Championships Presented by Innova & Legacy - Pros",
+      "event_key": "2026-socal-championships-presented-by-innova-leg",
+      "month": "Nov",
+      "place": 2,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "The Helix Open 2026 Presented by Helix Disc Golf and Innova",
       "event_key": "the-helix-open-2026-presented-by-helix-disc-golf",
@@ -31432,6 +31512,14 @@
   "hayden-carroll": [],
   "hayden-frederiksen": [
     {
+      "event": "Dynamic Discs Presents the Hyzer Olympics - 2026 Dirty Dozen Tour",
+      "event_key": "dynamic-discs-presents-the-hyzer-olympics-2026-d",
+      "month": "Nov",
+      "place": 2,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "4th Annual Calavera Open",
       "event_key": "4th-annual-calavera-open",
       "month": "Oct",
@@ -32075,6 +32163,22 @@
   ],
   "henrik-punkari": [],
   "henry-bente": [
+    {
+      "event": "Meridian Lions challenge II",
+      "event_key": "meridian-lions-challenge-ii",
+      "month": "Nov",
+      "place": 2,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Third Coast Memorial",
+      "event_key": "third-coast-memorial",
+      "month": "Nov",
+      "place": 2,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "Lone Star Disc Presents Panorama 11/13 (Flex Start)",
       "event_key": "lone-star-disc-presents-panorama-11-13-flex-star",
@@ -34685,6 +34789,22 @@
     }
   ],
   "jacob-blair": [
+    {
+      "event": "16th Annual Jelly Jam Presented by Infinite Discs",
+      "event_key": "16th-annual-jelly-jam-presented-by-infinite-disc",
+      "month": "Nov",
+      "place": 13,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "2026 Odyssey Challenge at Delaveaga",
+      "event_key": "2026-odyssey-challenge-at-delaveaga",
+      "month": "Nov",
+      "place": 5,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "DGPT - Ale Open presented by Discraft",
       "event_key": "ale-open-presented-by-discraft",
@@ -43481,6 +43601,22 @@
     }
   ],
   "kat-mertsch": [
+    {
+      "event": "Kat Mertsch Flex at Acorn Hill",
+      "event_key": "kat-mertsch-flex-at-acorn-hill",
+      "month": "Nov",
+      "place": 3,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Ledgestone Presents: The 2026 UNC Children's Hospital NICU Fundra",
+      "event_key": "ledgestone-presents-the-2026-unc-children-s-hosp",
+      "month": "Nov",
+      "place": 1,
+      "tier": "XC",
+      "tour": ""
+    },
     {
       "event": "43rd Annual Bill Trousdale Arkansas State Championships",
       "event_key": "43rd-annual-bill-trousdale-arkansas-state-champi",
@@ -54452,6 +54588,14 @@
   ],
   "maximus-meyer": [
     {
+      "event": "Las Vegas Challenge presented by Innova",
+      "event_key": "las-vegas-challenge-presented-by-innova",
+      "month": "Nov",
+      "place": 53,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "2026 Nevada State Disc Golf Championships",
       "event_key": "2026-nevada-state-disc-golf-championships",
       "month": "Sep",
@@ -58165,6 +58309,14 @@
   ],
   "nick-robinson": [
     {
+      "event": "Cold Turkey XXI - All Divisions",
+      "event_key": "cold-turkey-xxi-all-divisions",
+      "month": "Nov",
+      "place": 2,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "Dairyland Championship",
       "event_key": "dairyland-championship",
       "month": "Oct",
@@ -59947,6 +60099,22 @@
     }
   ],
   "ohn-scoggins": [
+    {
+      "event": "2026 SoCal Championships Presented by Innova & Legacy - Pros",
+      "event_key": "2026-socal-championships-presented-by-innova-leg",
+      "month": "Nov",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "Las Vegas Challenge presented by Innova",
+      "event_key": "las-vegas-challenge-presented-by-innova",
+      "month": "Nov",
+      "place": 1,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "DGPT Playoffs - DGPT Powerball Cup",
       "event_key": "playoffs-dgpt-powerball-cup",
@@ -66144,6 +66312,14 @@
   ],
   "ryan-mulder": [
     {
+      "event": "Ledgestone's Black Friday Flex",
+      "event_key": "ledgestone-s-black-friday-flex",
+      "month": "Nov",
+      "place": 3,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "New England Collegiate Championship - Team",
       "event_key": "new-england-collegiate-championship-team",
       "month": "Nov",
@@ -67366,6 +67542,14 @@
   "sawyer-barlow": [],
   "scott-adams": [
     {
+      "event": "Turkey Hangover",
+      "event_key": "turkey-hangover",
+      "month": "Nov",
+      "place": 3,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "23rd Annual Twisted Flyer Open, Presented By Innova",
       "event_key": "23rd-annual-twisted-flyer-open-presented-by-inno",
       "month": "Oct",
@@ -68285,6 +68469,14 @@
     }
   ],
   "shiru-liu": [
+    {
+      "event": "The Wildflower Women's Open - WFDGT 2026 Season Finale",
+      "event_key": "the-wildflower-women-s-open-wfdgt-2026-season-fi",
+      "month": "Nov",
+      "place": 5,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "Lyte Fiber Presents Baytown Disc Golf Festival - Sponsored by Inn",
       "event_key": "lyte-fiber-presents-baytown-disc-golf-festival-s",
@@ -69848,6 +70040,22 @@
   ],
   "stanislaus-amann": [
     {
+      "event": "GC Enzesfeld Open 2026",
+      "event_key": "gc-enzesfeld-open-2026",
+      "month": "Nov",
+      "place": 3,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "\u00d6sterreichische Doubles Staatsmeisterschaften 2026",
+      "event_key": "sterreichische-doubles-staatsmeisterschaften-202",
+      "month": "Nov",
+      "place": 2,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
       "event": "Drava Forester - 14th annual disc golf party event",
       "event_key": "drava-forester-14th-annual-disc-golf-party-event",
       "month": "Oct",
@@ -70092,6 +70300,14 @@
     }
   ],
   "stephanie-vincent": [
+    {
+      "event": "The Wildflower Women's Open - WFDGT 2026 Season Finale",
+      "event_key": "the-wildflower-women-s-open-wfdgt-2026-season-fi",
+      "month": "Nov",
+      "place": 2,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "The 1st Annual Blackberry Bramble - WFDGT",
       "event_key": "the-1st-annual-blackberry-bramble-wfdgt",
@@ -71312,6 +71528,14 @@
     }
   ],
   "taylor-coulam": [
+    {
+      "event": "All Day Disc Golf Presents the Downpour at Dabney",
+      "event_key": "all-day-disc-golf-presents-the-downpour-at-dabne",
+      "month": "Nov",
+      "place": 2,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "Hockinson Winter Huck",
       "event_key": "hockinson-winter-huck",
@@ -73383,6 +73607,14 @@
   "toby-mergen": [],
   "toke-kyed": [
     {
+      "event": "Vestens Vilde Vinter Cup - Esbjerg",
+      "event_key": "vestens-vilde-vinter-cup-esbjerg",
+      "month": "Nov",
+      "place": 10,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "TreeGrip Vinterliga '26/'27 - I:IV",
       "event_key": "treegrip-vinterliga-26-27-i-iv",
       "month": "Nov",
@@ -73634,6 +73866,22 @@
     }
   ],
   "tom-shanley": [
+    {
+      "event": "49er Showdown - Teams",
+      "event_key": "49er-showdown-teams",
+      "month": "Nov",
+      "place": 1,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
+      "event": "49er Showdown - Singles",
+      "event_key": "49er-showdown-singles",
+      "month": "Nov",
+      "place": 1,
+      "tier": "XC",
+      "tour": ""
+    },
     {
       "event": "2026 Innova Discs Myrtle Beach Open",
       "event_key": "2026-innova-discs-myrtle-beach-open",

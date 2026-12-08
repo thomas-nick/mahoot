@@ -32,7 +32,7 @@
       "major_win": 400.0
     }
   },
-  "updated_at": "2026-12-02T11:28:56.337803+00:00",
+  "updated_at": "2026-12-08T05:31:07.479670+00:00",
   "divisions": {
     "MPO": {
       "division": "MPO",
@@ -21919,6 +21919,77 @@
           "tour_rank": 281
         },
         {
+          "slug": "maximus-meyer",
+          "name": "Maximus Meyer",
+          "dgpt_rank": 186,
+          "manufacturer": "Unknown",
+          "dgpt_points": 28.67,
+          "dgpt_points_gain": 0.0,
+          "tour_weighted_points": 23.5,
+          "wins": 0,
+          "podiums": 0,
+          "top10": 0,
+          "tour_starts": 4,
+          "by_level": {
+            "major": {
+              "starts": 0,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 0.0
+            },
+            "elite": {
+              "starts": 3,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 22.5
+            },
+            "a_tier": {
+              "starts": 1,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 1.0
+            }
+          },
+          "recent_results": [
+            {
+              "event_key": "las-vegas-challenge-presented-by-innova",
+              "event": "Las Vegas Challenge presented by Innova",
+              "month": "Nov",
+              "place": 53,
+              "level": "a_tier",
+              "weighted_points": 1.0
+            },
+            {
+              "event_key": "northwest-championship-presented-by-latitude-64",
+              "event": "Northwest Championship Presented by Latitude 64\u00b0",
+              "month": "Jun",
+              "place": 78,
+              "level": "elite",
+              "weighted_points": 7.5
+            },
+            {
+              "event_key": "wge-otb-open-by-mvp-disc-sports",
+              "event": "/ WGE - OTB Open by MVP Disc Sports",
+              "month": "May",
+              "place": 55,
+              "level": "elite",
+              "weighted_points": 7.5
+            },
+            {
+              "event_key": "otb-open-by-mvp-disc-sports",
+              "event": "OTB Open by MVP Disc Sports",
+              "month": "May",
+              "place": 55,
+              "level": "elite",
+              "weighted_points": 7.5
+            }
+          ],
+          "tour_rank": 282
+        },
+        {
           "slug": "jarod-obrien",
           "name": "Jarod O'Brien",
           "dgpt_rank": 212,
@@ -21987,7 +22058,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 282
+          "tour_rank": 283
         },
         {
           "slug": "stevie-frisch",
@@ -22066,7 +22137,7 @@
               "weighted_points": 1.0
             }
           ],
-          "tour_rank": 283
+          "tour_rank": 284
         },
         {
           "slug": "kaspar-kukk",
@@ -22137,7 +22208,7 @@
               "weighted_points": 12.0
             }
           ],
-          "tour_rank": 284
+          "tour_rank": 285
         },
         {
           "slug": "eric-oakley",
@@ -22196,69 +22267,6 @@
               "event": "Discraft\u2019s Supreme Flight Open Presented by Florida\u2019s",
               "month": "Feb",
               "place": 73,
-              "level": "elite",
-              "weighted_points": 7.5
-            }
-          ],
-          "tour_rank": 285
-        },
-        {
-          "slug": "maximus-meyer",
-          "name": "Maximus Meyer",
-          "dgpt_rank": 186,
-          "manufacturer": "Unknown",
-          "dgpt_points": 28.67,
-          "dgpt_points_gain": 0.0,
-          "tour_weighted_points": 22.5,
-          "wins": 0,
-          "podiums": 0,
-          "top10": 0,
-          "tour_starts": 3,
-          "by_level": {
-            "major": {
-              "starts": 0,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 0.0
-            },
-            "elite": {
-              "starts": 3,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 22.5
-            },
-            "a_tier": {
-              "starts": 0,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 0.0
-            }
-          },
-          "recent_results": [
-            {
-              "event_key": "northwest-championship-presented-by-latitude-64",
-              "event": "Northwest Championship Presented by Latitude 64\u00b0",
-              "month": "Jun",
-              "place": 78,
-              "level": "elite",
-              "weighted_points": 7.5
-            },
-            {
-              "event_key": "wge-otb-open-by-mvp-disc-sports",
-              "event": "/ WGE - OTB Open by MVP Disc Sports",
-              "month": "May",
-              "place": 55,
-              "level": "elite",
-              "weighted_points": 7.5
-            },
-            {
-              "event_key": "otb-open-by-mvp-disc-sports",
-              "event": "OTB Open by MVP Disc Sports",
-              "month": "May",
-              "place": 55,
               "level": "elite",
               "weighted_points": 7.5
             }
@@ -30027,7 +30035,7 @@
           "month": "Nov",
           "level": "a_tier",
           "multiplier": 0.35,
-          "entries": 22,
+          "entries": 23,
           "winner": {
             "slug": "nathan-sexton-1",
             "name": "Nathan Sexton",
@@ -40738,7 +40746,7 @@
             "month": "Nov",
             "level": "a_tier",
             "multiplier": 0.35,
-            "entries": 22,
+            "entries": 23,
             "winner": {
               "slug": "nathan-sexton-1",
               "name": "Nathan Sexton",
@@ -40955,11 +40963,11 @@
           "manufacturer": "Innova",
           "dgpt_points": 2248.33,
           "dgpt_points_gain": 140.0,
-          "tour_weighted_points": 3098.2,
-          "wins": 14,
-          "podiums": 22,
-          "top10": 28,
-          "tour_starts": 29,
+          "tour_weighted_points": 3133.2,
+          "wins": 15,
+          "podiums": 23,
+          "top10": 29,
+          "tour_starts": 30,
           "by_level": {
             "major": {
               "starts": 3,
@@ -40976,14 +40984,22 @@
               "points": 2250.0
             },
             "a_tier": {
-              "starts": 11,
-              "wins": 10,
-              "podiums": 11,
-              "top10": 11,
-              "points": 376.2
+              "starts": 12,
+              "wins": 11,
+              "podiums": 12,
+              "top10": 12,
+              "points": 411.2
             }
           },
           "recent_results": [
+            {
+              "event_key": "las-vegas-challenge-presented-by-innova",
+              "event": "Las Vegas Challenge presented by Innova",
+              "month": "Nov",
+              "place": 1,
+              "level": "a_tier",
+              "weighted_points": 35.0
+            },
             {
               "event_key": "carolina-clash-pro-weekend-presented-by-dga",
               "event": "Carolina Clash Pro Weekend Presented by DGA",
@@ -41011,14 +41027,6 @@
             {
               "event_key": "playoffs-green-mountain-championship-presented-b",
               "event": "Playoffs - Green Mountain Championship presented by Discmani",
-              "month": "Sep",
-              "place": 1,
-              "level": "elite",
-              "weighted_points": 250.0
-            },
-            {
-              "event_key": "lws-open-at-idlewild",
-              "event": "LWS Open at Idlewild",
               "month": "Sep",
               "place": 1,
               "level": "elite",
@@ -51242,6 +51250,46 @@
       ],
       "events": [
         {
+          "id": "las-vegas-challenge-presented-by-innova",
+          "name": "Las Vegas Challenge presented by Innova",
+          "tier": "A",
+          "tour": "",
+          "month": "Nov",
+          "level": "a_tier",
+          "multiplier": 0.35,
+          "entries": 3,
+          "winner": {
+            "slug": "ohn-scoggins",
+            "name": "Ohn Scoggins",
+            "manufacturer": "Innova",
+            "place": 1,
+            "weighted_points": 35.0
+          },
+          "top_finishes": [
+            {
+              "slug": "ohn-scoggins",
+              "name": "Ohn Scoggins",
+              "manufacturer": "Innova",
+              "place": 1,
+              "weighted_points": 35.0
+            },
+            {
+              "slug": "jennifer-allen",
+              "name": "Jennifer Allen",
+              "manufacturer": "Innova",
+              "place": 1,
+              "weighted_points": 35.0
+            },
+            {
+              "slug": "taylor-chocek",
+              "name": "Taylor Chocek",
+              "manufacturer": "Discraft",
+              "place": 3,
+              "weighted_points": 19.2
+            }
+          ]
+        },
+        {
           "id": "2026-jacksonville-open-sponsored-by-dynamic-disc",
           "name": "2026 Jacksonville Open Sponsored by Dynamic Discs",
           "tier": "A",
@@ -51372,39 +51420,6 @@
               "manufacturer": "Unknown",
               "place": 4,
               "weighted_points": 12.2
-            }
-          ]
-        },
-        {
-          "id": "las-vegas-challenge-presented-by-innova",
-          "name": "Las Vegas Challenge presented by Innova",
-          "tier": "A",
-          "tour": "",
-          "month": "Nov",
-          "level": "a_tier",
-          "multiplier": 0.35,
-          "entries": 2,
-          "winner": {
-            "slug": "jennifer-allen",
-            "name": "Jennifer Allen",
-            "manufacturer": "Innova",
-            "place": 1,
-            "weighted_points": 35.0
-          },
-          "top_finishes": [
-            {
-              "slug": "jennifer-allen",
-              "name": "Jennifer Allen",
-              "manufacturer": "Innova",
-              "place": 1,
-              "weighted_points": 35.0
-            },
-            {
-              "slug": "taylor-chocek",
-              "name": "Taylor Chocek",
-              "manufacturer": "Discraft",
-              "place": 3,
-              "weighted_points": 19.2
             }
           ]
         },
@@ -57888,11 +57903,11 @@
           "manufacturer": "Innova",
           "dgpt_points": 2248.33,
           "dgpt_points_gain": 140.0,
-          "tour_weighted_points": 3098.2,
-          "wins": 14,
-          "podiums": 22,
-          "top10": 28,
-          "tour_starts": 29,
+          "tour_weighted_points": 3133.2,
+          "wins": 15,
+          "podiums": 23,
+          "top10": 29,
+          "tour_starts": 30,
           "by_level": {
             "major": {
               "starts": 3,
@@ -57909,14 +57924,22 @@
               "points": 2250.0
             },
             "a_tier": {
-              "starts": 11,
-              "wins": 10,
-              "podiums": 11,
-              "top10": 11,
-              "points": 376.2
+              "starts": 12,
+              "wins": 11,
+              "podiums": 12,
+              "top10": 12,
+              "points": 411.2
             }
           },
           "recent_results": [
+            {
+              "event_key": "las-vegas-challenge-presented-by-innova",
+              "event": "Las Vegas Challenge presented by Innova",
+              "month": "Nov",
+              "place": 1,
+              "level": "a_tier",
+              "weighted_points": 35.0
+            },
             {
               "event_key": "carolina-clash-pro-weekend-presented-by-dga",
               "event": "Carolina Clash Pro Weekend Presented by DGA",
@@ -57944,14 +57967,6 @@
             {
               "event_key": "playoffs-green-mountain-championship-presented-b",
               "event": "Playoffs - Green Mountain Championship presented by Discmani",
-              "month": "Sep",
-              "place": 1,
-              "level": "elite",
-              "weighted_points": 250.0
-            },
-            {
-              "event_key": "lws-open-at-idlewild",
-              "event": "LWS Open at Idlewild",
               "month": "Sep",
               "place": 1,
               "level": "elite",
@@ -57967,11 +57982,11 @@
           "manufacturer": "Innova",
           "dgpt_points": 2248.33,
           "dgpt_points_gain": 140.0,
-          "tour_weighted_points": 3098.2,
-          "wins": 14,
-          "podiums": 22,
-          "top10": 28,
-          "tour_starts": 29,
+          "tour_weighted_points": 3133.2,
+          "wins": 15,
+          "podiums": 23,
+          "top10": 29,
+          "tour_starts": 30,
           "by_level": {
             "major": {
               "starts": 3,
@@ -57988,14 +58003,22 @@
               "points": 2250.0
             },
             "a_tier": {
-              "starts": 11,
-              "wins": 10,
-              "podiums": 11,
-              "top10": 11,
-              "points": 376.2
+              "starts": 12,
+              "wins": 11,
+              "podiums": 12,
+              "top10": 12,
+              "points": 411.2
             }
           },
           "recent_results": [
+            {
+              "event_key": "las-vegas-challenge-presented-by-innova",
+              "event": "Las Vegas Challenge presented by Innova",
+              "month": "Nov",
+              "place": 1,
+              "level": "a_tier",
+              "weighted_points": 35.0
+            },
             {
               "event_key": "carolina-clash-pro-weekend-presented-by-dga",
               "event": "Carolina Clash Pro Weekend Presented by DGA",
@@ -58027,19 +58050,51 @@
               "place": 1,
               "level": "elite",
               "weighted_points": 250.0
-            },
-            {
-              "event_key": "lws-open-at-idlewild",
-              "event": "LWS Open at Idlewild",
-              "month": "Sep",
-              "place": 1,
-              "level": "elite",
-              "weighted_points": 250.0
             }
           ],
           "tour_rank": 1
         },
         "recent_events": [
+          {
+            "id": "las-vegas-challenge-presented-by-innova",
+            "name": "Las Vegas Challenge presented by Innova",
+            "tier": "A",
+            "tour": "",
+            "month": "Nov",
+            "level": "a_tier",
+            "multiplier": 0.35,
+            "entries": 3,
+            "winner": {
+              "slug": "ohn-scoggins",
+              "name": "Ohn Scoggins",
+              "manufacturer": "Innova",
+              "place": 1,
+              "weighted_points": 35.0
+            },
+            "top_finishes": [
+              {
+                "slug": "ohn-scoggins",
+                "name": "Ohn Scoggins",
+                "manufacturer": "Innova",
+                "place": 1,
+                "weighted_points": 35.0
+              },
+              {
+                "slug": "jennifer-allen",
+                "name": "Jennifer Allen",
+                "manufacturer": "Innova",
+                "place": 1,
+                "weighted_points": 35.0
+              },
+              {
+                "slug": "taylor-chocek",
+                "name": "Taylor Chocek",
+                "manufacturer": "Discraft",
+                "place": 3,
+                "weighted_points": 19.2
+              }
+            ]
+          },
           {
             "id": "2026-jacksonville-open-sponsored-by-dynamic-disc",
             "name": "2026 Jacksonville Open Sponsored by Dynamic Discs",
@@ -58171,39 +58226,6 @@
                 "manufacturer": "Unknown",
                 "place": 4,
                 "weighted_points": 12.2
-              }
-            ]
-          },
-          {
-            "id": "las-vegas-challenge-presented-by-innova",
-            "name": "Las Vegas Challenge presented by Innova",
-            "tier": "A",
-            "tour": "",
-            "month": "Nov",
-            "level": "a_tier",
-            "multiplier": 0.35,
-            "entries": 2,
-            "winner": {
-              "slug": "jennifer-allen",
-              "name": "Jennifer Allen",
-              "manufacturer": "Innova",
-              "place": 1,
-              "weighted_points": 35.0
-            },
-            "top_finishes": [
-              {
-                "slug": "jennifer-allen",
-                "name": "Jennifer Allen",
-                "manufacturer": "Innova",
-                "place": 1,
-                "weighted_points": 35.0
-              },
-              {
-                "slug": "taylor-chocek",
-                "name": "Taylor Chocek",
-                "manufacturer": "Discraft",
-                "place": 3,
-                "weighted_points": 19.2
               }
             ]
           }

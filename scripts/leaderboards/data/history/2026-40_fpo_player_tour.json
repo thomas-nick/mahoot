@@ -1,15 +1,15 @@
 {
   "division": "FPO",
   "week": "2026-40",
-  "saved_at": "2026-12-02T11:31:23.175479+00:00",
+  "saved_at": "2026-12-08T05:32:38.864267+00:00",
   "players": [
     {
       "slug": "ohn-scoggins",
       "name": "Ohn Scoggins",
       "tour_rank": 1,
-      "tour_weighted_points": 3098.2,
+      "tour_weighted_points": 3133.2,
       "dgpt_rank": 1,
-      "wins": 14
+      "wins": 15
     },
     {
       "slug": "holyn-handley",

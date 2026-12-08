@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T11:31:23.266868+00:00",
+  "updated_at": "2026-12-08T05:32:38.923542+00:00",
   "divisions": {
     "MPO": {
       "weeks": [
@@ -4426,7 +4426,7 @@
               {
                 "id": "ohn-scoggins",
                 "label": "Ohn Scoggins",
-                "points": 3098.2,
+                "points": 3133.2,
                 "rank": 1
               },
               {
@@ -4557,7 +4557,7 @@
               },
               {
                 "week": "2026-40",
-                "value": 3098.2,
+                "value": 3133.2,
                 "rank": 1
               }
             ]
