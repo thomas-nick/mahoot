@@ -32,7 +32,7 @@
       "major_win": 400.0
     }
   },
-  "updated_at": "2026-12-08T05:31:07.479670+00:00",
+  "updated_at": "2026-12-08T23:51:50.336819+00:00",
   "divisions": {
     "MPO": {
       "division": "MPO",
@@ -40,11 +40,11 @@
       "year": "2026",
       "player_count": 560,
       "tour_player_count": 414,
-      "event_count": 213,
+      "event_count": 215,
       "events_by_level": {
         "major": 8,
         "elite": 19,
-        "a_tier": 186
+        "a_tier": 188
       },
       "players": [
         {
@@ -9291,6 +9291,85 @@
           "tour_rank": 117
         },
         {
+          "slug": "nicholas-gill",
+          "name": "Nicholas Gill",
+          "dgpt_rank": 134,
+          "manufacturer": "Discraft",
+          "dgpt_points": 63.5,
+          "dgpt_points_gain": 0.0,
+          "tour_weighted_points": 150.5,
+          "wins": 2,
+          "podiums": 3,
+          "top10": 4,
+          "tour_starts": 9,
+          "by_level": {
+            "major": {
+              "starts": 2,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 24.0
+            },
+            "elite": {
+              "starts": 2,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 27.5
+            },
+            "a_tier": {
+              "starts": 5,
+              "wins": 2,
+              "podiums": 3,
+              "top10": 4,
+              "points": 99.0
+            }
+          },
+          "recent_results": [
+            {
+              "event_key": "traveling-chains-pr-and-go-throw-presents-playa-",
+              "event": "Traveling Chains PR and Go Throw Presents Playa Lucia Open '",
+              "month": "Dec",
+              "place": 9,
+              "level": "a_tier",
+              "weighted_points": 7.0
+            },
+            {
+              "event_key": "lower-peninsula-open-presented-by-innova",
+              "event": "Lower Peninsula Open - Presented by Innova",
+              "month": "Sep",
+              "place": 1,
+              "level": "a_tier",
+              "weighted_points": 35.0
+            },
+            {
+              "event_key": "14th-annual-hamilton-county-open",
+              "event": "14th Annual Hamilton County Open",
+              "month": "Sep",
+              "place": 3,
+              "level": "a_tier",
+              "weighted_points": 19.2
+            },
+            {
+              "event_key": "2026-dgpt-doubles-championship-at-the-preserve-p",
+              "event": "2026 DGPT Doubles Championship at The Preserve presented by ",
+              "month": "Aug",
+              "place": 20,
+              "level": "elite",
+              "weighted_points": 20.0
+            },
+            {
+              "event_key": "2026-pdga-professional-disc-golf-world-champions",
+              "event": "2026 PDGA Professional Disc Golf World Championships present",
+              "month": "Aug",
+              "place": 155,
+              "level": "major",
+              "weighted_points": 12.0
+            }
+          ],
+          "tour_rank": 118
+        },
+        {
           "slug": "jacob-blair",
           "name": "Jacob Blair",
           "dgpt_rank": 121,
@@ -9363,85 +9442,6 @@
               "event": "/ WGE - OTB Open by MVP Disc Sports",
               "month": "May",
               "place": 88,
-              "level": "elite",
-              "weighted_points": 7.5
-            }
-          ],
-          "tour_rank": 118
-        },
-        {
-          "slug": "nicholas-gill",
-          "name": "Nicholas Gill",
-          "dgpt_rank": 134,
-          "manufacturer": "Discraft",
-          "dgpt_points": 63.5,
-          "dgpt_points_gain": 0.0,
-          "tour_weighted_points": 143.5,
-          "wins": 2,
-          "podiums": 3,
-          "top10": 3,
-          "tour_starts": 8,
-          "by_level": {
-            "major": {
-              "starts": 2,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 24.0
-            },
-            "elite": {
-              "starts": 2,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 27.5
-            },
-            "a_tier": {
-              "starts": 4,
-              "wins": 2,
-              "podiums": 3,
-              "top10": 3,
-              "points": 92.0
-            }
-          },
-          "recent_results": [
-            {
-              "event_key": "lower-peninsula-open-presented-by-innova",
-              "event": "Lower Peninsula Open - Presented by Innova",
-              "month": "Sep",
-              "place": 1,
-              "level": "a_tier",
-              "weighted_points": 35.0
-            },
-            {
-              "event_key": "14th-annual-hamilton-county-open",
-              "event": "14th Annual Hamilton County Open",
-              "month": "Sep",
-              "place": 3,
-              "level": "a_tier",
-              "weighted_points": 19.2
-            },
-            {
-              "event_key": "2026-dgpt-doubles-championship-at-the-preserve-p",
-              "event": "2026 DGPT Doubles Championship at The Preserve presented by ",
-              "month": "Aug",
-              "place": 20,
-              "level": "elite",
-              "weighted_points": 20.0
-            },
-            {
-              "event_key": "2026-pdga-professional-disc-golf-world-champions",
-              "event": "2026 PDGA Professional Disc Golf World Championships present",
-              "month": "Aug",
-              "place": 155,
-              "level": "major",
-              "weighted_points": 12.0
-            },
-            {
-              "event_key": "ledgestone-open",
-              "event": "Ledgestone Open",
-              "month": "Jul",
-              "place": 82,
               "level": "elite",
               "weighted_points": 7.5
             }
@@ -9836,6 +9836,85 @@
           "tour_rank": 124
         },
         {
+          "slug": "gregg-barsby",
+          "name": "Gregg Barsby",
+          "dgpt_rank": 155,
+          "manufacturer": "Innova",
+          "dgpt_points": 46.5,
+          "dgpt_points_gain": 0.0,
+          "tour_weighted_points": 136.2,
+          "wins": 0,
+          "podiums": 2,
+          "top10": 5,
+          "tour_starts": 12,
+          "by_level": {
+            "major": {
+              "starts": 2,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 24.0
+            },
+            "elite": {
+              "starts": 3,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 35.0
+            },
+            "a_tier": {
+              "starts": 7,
+              "wins": 0,
+              "podiums": 2,
+              "top10": 5,
+              "points": 77.2
+            }
+          },
+          "recent_results": [
+            {
+              "event_key": "traveling-chains-pr-and-go-throw-presents-playa-",
+              "event": "Traveling Chains PR and Go Throw Presents Playa Lucia Open '",
+              "month": "Dec",
+              "place": 6,
+              "level": "a_tier",
+              "weighted_points": 7.0
+            },
+            {
+              "event_key": "las-vegas-challenge-presented-by-innova",
+              "event": "Las Vegas Challenge presented by Innova",
+              "month": "Nov",
+              "place": 20,
+              "level": "a_tier",
+              "weighted_points": 2.8
+            },
+            {
+              "event_key": "2026-oklahoma-open",
+              "event": "2026 Oklahoma Open",
+              "month": "Oct",
+              "place": 2,
+              "level": "a_tier",
+              "weighted_points": 26.2
+            },
+            {
+              "event_key": "2026-united-states-disc-golf-championship",
+              "event": "2026 United States Disc Golf Championship",
+              "month": "Oct",
+              "place": 87,
+              "level": "major",
+              "weighted_points": 12.0
+            },
+            {
+              "event_key": "the-keeper-of-the-chains-presented-by-innova-dis",
+              "event": "The Keeper of the Chains - Presented by: Innova Disc Golf",
+              "month": "Aug",
+              "place": 9,
+              "level": "a_tier",
+              "weighted_points": 7.0
+            }
+          ],
+          "tour_rank": 125
+        },
+        {
           "slug": "dustin-keegan",
           "name": "Dustin Keegan",
           "dgpt_rank": 154,
@@ -9912,7 +9991,7 @@
               "weighted_points": 35.0
             }
           ],
-          "tour_rank": 125
+          "tour_rank": 126
         },
         {
           "slug": "jeremy-koling",
@@ -9989,85 +10068,6 @@
               "place": 6,
               "level": "a_tier",
               "weighted_points": 7.0
-            }
-          ],
-          "tour_rank": 126
-        },
-        {
-          "slug": "gregg-barsby",
-          "name": "Gregg Barsby",
-          "dgpt_rank": 155,
-          "manufacturer": "Innova",
-          "dgpt_points": 46.5,
-          "dgpt_points_gain": 0.0,
-          "tour_weighted_points": 129.2,
-          "wins": 0,
-          "podiums": 2,
-          "top10": 4,
-          "tour_starts": 11,
-          "by_level": {
-            "major": {
-              "starts": 2,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 24.0
-            },
-            "elite": {
-              "starts": 3,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 35.0
-            },
-            "a_tier": {
-              "starts": 6,
-              "wins": 0,
-              "podiums": 2,
-              "top10": 4,
-              "points": 70.2
-            }
-          },
-          "recent_results": [
-            {
-              "event_key": "las-vegas-challenge-presented-by-innova",
-              "event": "Las Vegas Challenge presented by Innova",
-              "month": "Nov",
-              "place": 20,
-              "level": "a_tier",
-              "weighted_points": 2.8
-            },
-            {
-              "event_key": "2026-oklahoma-open",
-              "event": "2026 Oklahoma Open",
-              "month": "Oct",
-              "place": 2,
-              "level": "a_tier",
-              "weighted_points": 26.2
-            },
-            {
-              "event_key": "2026-united-states-disc-golf-championship",
-              "event": "2026 United States Disc Golf Championship",
-              "month": "Oct",
-              "place": 87,
-              "level": "major",
-              "weighted_points": 12.0
-            },
-            {
-              "event_key": "the-keeper-of-the-chains-presented-by-innova-dis",
-              "event": "The Keeper of the Chains - Presented by: Innova Disc Golf",
-              "month": "Aug",
-              "place": 9,
-              "level": "a_tier",
-              "weighted_points": 7.0
-            },
-            {
-              "event_key": "2026-dgpt-doubles-championship-at-the-preserve-p",
-              "event": "2026 DGPT Doubles Championship at The Preserve presented by ",
-              "month": "Aug",
-              "place": 22,
-              "level": "elite",
-              "weighted_points": 20.0
             }
           ],
           "tour_rank": 127
@@ -10547,6 +10547,85 @@
           "tour_rank": 133
         },
         {
+          "slug": "carter-ahrens",
+          "name": "Carter Ahrens",
+          "dgpt_rank": 306,
+          "manufacturer": "Lonestar",
+          "dgpt_points": 8.5,
+          "dgpt_points_gain": 0.0,
+          "tour_weighted_points": 122.7,
+          "wins": 0,
+          "podiums": 1,
+          "top10": 3,
+          "tour_starts": 6,
+          "by_level": {
+            "major": {
+              "starts": 1,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 1,
+              "points": 80.0
+            },
+            "elite": {
+              "starts": 1,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 7.5
+            },
+            "a_tier": {
+              "starts": 4,
+              "wins": 0,
+              "podiums": 1,
+              "top10": 2,
+              "points": 35.2
+            }
+          },
+          "recent_results": [
+            {
+              "event_key": "nevada-open-sponsored-by-prodigy-discs",
+              "event": "Nevada Open sponsored by Prodigy Discs",
+              "month": "Nov",
+              "place": 5,
+              "level": "a_tier",
+              "weighted_points": 12.2
+            },
+            {
+              "event_key": "21st-annual-four-states-open-sponsored-by-patrio",
+              "event": "21st Annual Four States Open Sponsored By Patriots Gold & Si",
+              "month": "Sep",
+              "place": 3,
+              "level": "a_tier",
+              "weighted_points": 19.2
+            },
+            {
+              "event_key": "coral-fall-classic-sponsored-by-coral-swimming-p",
+              "event": "Coral Fall Classic sponsored by Coral Swimming Pool Supply C",
+              "month": "Sep",
+              "place": 16,
+              "level": "a_tier",
+              "weighted_points": 2.8
+            },
+            {
+              "event_key": "the-keeper-of-the-chains-presented-by-innova-dis",
+              "event": "The Keeper of the Chains - Presented by: Innova Disc Golf",
+              "month": "Aug",
+              "place": 33,
+              "level": "a_tier",
+              "weighted_points": 1.0
+            },
+            {
+              "event_key": "2026-dgpt-doubles-championship-at-the-preserve-p",
+              "event": "2026 DGPT Doubles Championship at The Preserve presented by ",
+              "month": "Aug",
+              "place": 35,
+              "level": "elite",
+              "weighted_points": 7.5
+            }
+          ],
+          "tour_rank": 134
+        },
+        {
           "slug": "kevin-kieferiii",
           "name": "Kevin Kiefer III",
           "dgpt_rank": 208,
@@ -10621,85 +10700,6 @@
               "place": 14,
               "level": "a_tier",
               "weighted_points": 2.8
-            }
-          ],
-          "tour_rank": 134
-        },
-        {
-          "slug": "carter-ahrens",
-          "name": "Carter Ahrens",
-          "dgpt_rank": 306,
-          "manufacturer": "Lonestar",
-          "dgpt_points": 8.5,
-          "dgpt_points_gain": 0.0,
-          "tour_weighted_points": 119.9,
-          "wins": 0,
-          "podiums": 1,
-          "top10": 3,
-          "tour_starts": 5,
-          "by_level": {
-            "major": {
-              "starts": 1,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 1,
-              "points": 80.0
-            },
-            "elite": {
-              "starts": 1,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 7.5
-            },
-            "a_tier": {
-              "starts": 3,
-              "wins": 0,
-              "podiums": 1,
-              "top10": 2,
-              "points": 32.4
-            }
-          },
-          "recent_results": [
-            {
-              "event_key": "nevada-open-sponsored-by-prodigy-discs",
-              "event": "Nevada Open sponsored by Prodigy Discs",
-              "month": "Nov",
-              "place": 5,
-              "level": "a_tier",
-              "weighted_points": 12.2
-            },
-            {
-              "event_key": "21st-annual-four-states-open-sponsored-by-patrio",
-              "event": "21st Annual Four States Open Sponsored By Patriots Gold & Si",
-              "month": "Sep",
-              "place": 3,
-              "level": "a_tier",
-              "weighted_points": 19.2
-            },
-            {
-              "event_key": "the-keeper-of-the-chains-presented-by-innova-dis",
-              "event": "The Keeper of the Chains - Presented by: Innova Disc Golf",
-              "month": "Aug",
-              "place": 33,
-              "level": "a_tier",
-              "weighted_points": 1.0
-            },
-            {
-              "event_key": "2026-dgpt-doubles-championship-at-the-preserve-p",
-              "event": "2026 DGPT Doubles Championship at The Preserve presented by ",
-              "month": "Aug",
-              "place": 35,
-              "level": "elite",
-              "weighted_points": 7.5
-            },
-            {
-              "event_key": "2026-college-disc-golf-national-championships-si",
-              "event": "2026 College Disc Golf National Championships - Singles MC1",
-              "month": "Apr",
-              "place": 6,
-              "level": "major",
-              "weighted_points": 80.0
             }
           ],
           "tour_rank": 135
@@ -15342,6 +15342,85 @@
           "tour_rank": 194
         },
         {
+          "slug": "caleb-bruce",
+          "name": "Caleb Bruce",
+          "dgpt_rank": 226,
+          "manufacturer": "Unknown",
+          "dgpt_points": 17.67,
+          "dgpt_points_gain": 0.0,
+          "tour_weighted_points": 60.3,
+          "wins": 0,
+          "podiums": 1,
+          "top10": 1,
+          "tour_starts": 8,
+          "by_level": {
+            "major": {
+              "starts": 1,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 12.0
+            },
+            "elite": {
+              "starts": 3,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 22.5
+            },
+            "a_tier": {
+              "starts": 4,
+              "wins": 0,
+              "podiums": 1,
+              "top10": 1,
+              "points": 25.8
+            }
+          },
+          "recent_results": [
+            {
+              "event_key": "coral-fall-classic-sponsored-by-coral-swimming-p",
+              "event": "Coral Fall Classic sponsored by Coral Swimming Pool Supply C",
+              "month": "Sep",
+              "place": 3,
+              "level": "a_tier",
+              "weighted_points": 19.2
+            },
+            {
+              "event_key": "discmania-challenge-presented-by-trubank",
+              "event": "Discmania Challenge presented by TruBank",
+              "month": "Aug",
+              "place": 82,
+              "level": "elite",
+              "weighted_points": 7.5
+            },
+            {
+              "event_key": "2026-pdga-professional-disc-golf-world-champions",
+              "event": "2026 PDGA Professional Disc Golf World Championships present",
+              "month": "Aug",
+              "place": 99,
+              "level": "major",
+              "weighted_points": 12.0
+            },
+            {
+              "event_key": "jomezpro-champions-landing-open-presented-by-dyn",
+              "event": "JomezPro Champions Landing Open presented by Dynamic Discs",
+              "month": "Jul",
+              "place": 28,
+              "level": "a_tier",
+              "weighted_points": 1.0
+            },
+            {
+              "event_key": "ledgestone-open",
+              "event": "Ledgestone Open",
+              "month": "Jul",
+              "place": 125,
+              "level": "elite",
+              "weighted_points": 7.5
+            }
+          ],
+          "tour_rank": 195
+        },
+        {
           "slug": "randon-latta",
           "name": "Randon Latta",
           "dgpt_rank": 299,
@@ -15418,7 +15497,7 @@
               "weighted_points": 35.0
             }
           ],
-          "tour_rank": 195
+          "tour_rank": 196
         },
         {
           "slug": "frank-smith",
@@ -15497,7 +15576,7 @@
               "weighted_points": 26.2
             }
           ],
-          "tour_rank": 196
+          "tour_rank": 197
         },
         {
           "slug": "luukas-rokkanen",
@@ -15576,7 +15655,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 197
+          "tour_rank": 198
         },
         {
           "slug": "andrew-martin",
@@ -15655,7 +15734,7 @@
               "weighted_points": 19.2
             }
           ],
-          "tour_rank": 198
+          "tour_rank": 199
         },
         {
           "slug": "dawson-snelling",
@@ -15734,7 +15813,7 @@
               "weighted_points": 19.2
             }
           ],
-          "tour_rank": 199
+          "tour_rank": 200
         },
         {
           "slug": "patrick-burke",
@@ -15797,7 +15876,7 @@
               "weighted_points": 12.0
             }
           ],
-          "tour_rank": 200
+          "tour_rank": 201
         },
         {
           "slug": "max-anderson",
@@ -15868,7 +15947,7 @@
               "weighted_points": 26.2
             }
           ],
-          "tour_rank": 201
+          "tour_rank": 202
         },
         {
           "slug": "emil-karlsson",
@@ -15947,7 +16026,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 202
+          "tour_rank": 203
         },
         {
           "slug": "calvin-caldwell",
@@ -16026,7 +16105,7 @@
               "weighted_points": 12.2
             }
           ],
-          "tour_rank": 203
+          "tour_rank": 204
         },
         {
           "slug": "egert-htt",
@@ -16105,7 +16184,7 @@
               "weighted_points": 12.0
             }
           ],
-          "tour_rank": 204
+          "tour_rank": 205
         },
         {
           "slug": "calvin-delamere",
@@ -16184,7 +16263,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 205
+          "tour_rank": 206
         },
         {
           "slug": "zane-letts",
@@ -16263,7 +16342,7 @@
               "weighted_points": 1.0
             }
           ],
-          "tour_rank": 206
+          "tour_rank": 207
         },
         {
           "slug": "timothy-tjjohnsonjr",
@@ -16342,7 +16421,7 @@
               "weighted_points": 2.8
             }
           ],
-          "tour_rank": 207
+          "tour_rank": 208
         },
         {
           "slug": "severi-saviniemi",
@@ -16421,7 +16500,7 @@
               "weighted_points": 2.8
             }
           ],
-          "tour_rank": 208
+          "tour_rank": 209
         },
         {
           "slug": "nooa-hmlinen",
@@ -16500,7 +16579,7 @@
               "weighted_points": 19.2
             }
           ],
-          "tour_rank": 209
+          "tour_rank": 210
         },
         {
           "slug": "caleb-joiner",
@@ -16579,7 +16658,7 @@
               "weighted_points": 7.0
             }
           ],
-          "tour_rank": 210
+          "tour_rank": 211
         },
         {
           "slug": "ville-parpala",
@@ -16658,7 +16737,7 @@
               "weighted_points": 2.8
             }
           ],
-          "tour_rank": 211
+          "tour_rank": 212
         },
         {
           "slug": "matthew-henderson",
@@ -16737,7 +16816,7 @@
               "weighted_points": 1.0
             }
           ],
-          "tour_rank": 212
+          "tour_rank": 213
         },
         {
           "slug": "aidan-guthrie",
@@ -16816,7 +16895,7 @@
               "weighted_points": 12.2
             }
           ],
-          "tour_rank": 213
+          "tour_rank": 214
         },
         {
           "slug": "sias-elmore",
@@ -16895,7 +16974,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 214
+          "tour_rank": 215
         },
         {
           "slug": "morten-brenna",
@@ -16966,7 +17045,7 @@
               "weighted_points": 12.0
             }
           ],
-          "tour_rank": 215
+          "tour_rank": 216
         },
         {
           "slug": "john-jones",
@@ -17045,7 +17124,7 @@
               "weighted_points": 1.0
             }
           ],
-          "tour_rank": 216
+          "tour_rank": 217
         },
         {
           "slug": "joshua-anthon",
@@ -17124,7 +17203,7 @@
               "weighted_points": 7.0
             }
           ],
-          "tour_rank": 217
+          "tour_rank": 218
         },
         {
           "slug": "stephen-becker",
@@ -17203,7 +17282,7 @@
               "weighted_points": 1.0
             }
           ],
-          "tour_rank": 218
+          "tour_rank": 219
         },
         {
           "slug": "ryan-mulder",
@@ -17282,7 +17361,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 219
+          "tour_rank": 220
         },
         {
           "slug": "anders-lind",
@@ -17361,7 +17440,7 @@
               "weighted_points": 2.8
             }
           ],
-          "tour_rank": 220
+          "tour_rank": 221
         },
         {
           "slug": "ryan-sheldon",
@@ -17432,7 +17511,7 @@
               "weighted_points": 2.8
             }
           ],
-          "tour_rank": 221
+          "tour_rank": 222
         },
         {
           "slug": "donovan-stein",
@@ -17511,7 +17590,7 @@
               "weighted_points": 2.8
             }
           ],
-          "tour_rank": 222
+          "tour_rank": 223
         },
         {
           "slug": "christian-dietrich",
@@ -17566,7 +17645,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 223
+          "tour_rank": 224
         },
         {
           "slug": "yvind-jarnes",
@@ -17645,7 +17724,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 224
+          "tour_rank": 225
         },
         {
           "slug": "will-goeringer",
@@ -17708,7 +17787,7 @@
               "weighted_points": 2.8
             }
           ],
-          "tour_rank": 225
+          "tour_rank": 226
         },
         {
           "slug": "rasmus-lampela",
@@ -17787,7 +17866,7 @@
               "weighted_points": 2.8
             }
           ],
-          "tour_rank": 226
+          "tour_rank": 227
         },
         {
           "slug": "scott-adams",
@@ -17866,7 +17945,7 @@
               "weighted_points": 1.0
             }
           ],
-          "tour_rank": 227
+          "tour_rank": 228
         },
         {
           "slug": "collin-thompson",
@@ -17937,7 +18016,7 @@
               "weighted_points": 2.8
             }
           ],
-          "tour_rank": 228
+          "tour_rank": 229
         },
         {
           "slug": "mathias-villota",
@@ -18016,7 +18095,7 @@
               "weighted_points": 12.0
             }
           ],
-          "tour_rank": 229
+          "tour_rank": 230
         },
         {
           "slug": "matthew-brown-1",
@@ -18095,7 +18174,7 @@
               "weighted_points": 2.8
             }
           ],
-          "tour_rank": 230
+          "tour_rank": 231
         },
         {
           "slug": "jared-stoll",
@@ -18174,7 +18253,7 @@
               "weighted_points": 1.0
             }
           ],
-          "tour_rank": 231
+          "tour_rank": 232
         },
         {
           "slug": "blrrn-sgeirsson",
@@ -18235,85 +18314,6 @@
               "place": 83,
               "level": "elite",
               "weighted_points": 7.5
-            }
-          ],
-          "tour_rank": 232
-        },
-        {
-          "slug": "caleb-bruce",
-          "name": "Caleb Bruce",
-          "dgpt_rank": 226,
-          "manufacturer": "Unknown",
-          "dgpt_points": 17.67,
-          "dgpt_points_gain": 0.0,
-          "tour_weighted_points": 41.1,
-          "wins": 0,
-          "podiums": 0,
-          "top10": 0,
-          "tour_starts": 7,
-          "by_level": {
-            "major": {
-              "starts": 1,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 12.0
-            },
-            "elite": {
-              "starts": 3,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 22.5
-            },
-            "a_tier": {
-              "starts": 3,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 6.6
-            }
-          },
-          "recent_results": [
-            {
-              "event_key": "discmania-challenge-presented-by-trubank",
-              "event": "Discmania Challenge presented by TruBank",
-              "month": "Aug",
-              "place": 82,
-              "level": "elite",
-              "weighted_points": 7.5
-            },
-            {
-              "event_key": "2026-pdga-professional-disc-golf-world-champions",
-              "event": "2026 PDGA Professional Disc Golf World Championships present",
-              "month": "Aug",
-              "place": 99,
-              "level": "major",
-              "weighted_points": 12.0
-            },
-            {
-              "event_key": "jomezpro-champions-landing-open-presented-by-dyn",
-              "event": "JomezPro Champions Landing Open presented by Dynamic Discs",
-              "month": "Jul",
-              "place": 28,
-              "level": "a_tier",
-              "weighted_points": 1.0
-            },
-            {
-              "event_key": "ledgestone-open",
-              "event": "Ledgestone Open",
-              "month": "Jul",
-              "place": 125,
-              "level": "elite",
-              "weighted_points": 7.5
-            },
-            {
-              "event_key": "q-series-2026-star-city-classic-presented-by-dga",
-              "event": "Q-Series - 2026 Star City Classic Presented by DGA",
-              "month": "Jun",
-              "place": 11,
-              "level": "a_tier",
-              "weighted_points": 2.8
             }
           ],
           "tour_rank": 233
@@ -30028,6 +30028,39 @@
       ],
       "events": [
         {
+          "id": "traveling-chains-pr-and-go-throw-presents-playa-",
+          "name": "Traveling Chains PR and Go Throw Presents Playa Lucia Open '",
+          "tier": "A",
+          "tour": "",
+          "month": "Dec",
+          "level": "a_tier",
+          "multiplier": 0.35,
+          "entries": 2,
+          "winner": {
+            "slug": "gregg-barsby",
+            "name": "Gregg Barsby",
+            "manufacturer": "Innova",
+            "place": 6,
+            "weighted_points": 7.0
+          },
+          "top_finishes": [
+            {
+              "slug": "gregg-barsby",
+              "name": "Gregg Barsby",
+              "manufacturer": "Innova",
+              "place": 6,
+              "weighted_points": 7.0
+            },
+            {
+              "slug": "nicholas-gill",
+              "name": "Nicholas Gill",
+              "manufacturer": "Discraft",
+              "place": 9,
+              "weighted_points": 7.0
+            }
+          ]
+        },
+        {
           "id": "las-vegas-challenge-presented-by-innova",
           "name": "Las Vegas Challenge presented by Innova",
           "tier": "A",
@@ -32477,6 +32510,39 @@
               "manufacturer": "Unknown",
               "place": 1,
               "weighted_points": 35.0
+            }
+          ]
+        },
+        {
+          "id": "coral-fall-classic-sponsored-by-coral-swimming-p",
+          "name": "Coral Fall Classic sponsored by Coral Swimming Pool Supply C",
+          "tier": "A",
+          "tour": "",
+          "month": "Sep",
+          "level": "a_tier",
+          "multiplier": 0.35,
+          "entries": 2,
+          "winner": {
+            "slug": "caleb-bruce",
+            "name": "Caleb Bruce",
+            "manufacturer": "Unknown",
+            "place": 3,
+            "weighted_points": 19.2
+          },
+          "top_finishes": [
+            {
+              "slug": "caleb-bruce",
+              "name": "Caleb Bruce",
+              "manufacturer": "Unknown",
+              "place": 3,
+              "weighted_points": 19.2
+            },
+            {
+              "slug": "carter-ahrens",
+              "name": "Carter Ahrens",
+              "manufacturer": "Lonestar",
+              "place": 16,
+              "weighted_points": 2.8
             }
           ]
         },
@@ -40739,6 +40805,39 @@
         },
         "recent_events": [
           {
+            "id": "traveling-chains-pr-and-go-throw-presents-playa-",
+            "name": "Traveling Chains PR and Go Throw Presents Playa Lucia Open '",
+            "tier": "A",
+            "tour": "",
+            "month": "Dec",
+            "level": "a_tier",
+            "multiplier": 0.35,
+            "entries": 2,
+            "winner": {
+              "slug": "gregg-barsby",
+              "name": "Gregg Barsby",
+              "manufacturer": "Innova",
+              "place": 6,
+              "weighted_points": 7.0
+            },
+            "top_finishes": [
+              {
+                "slug": "gregg-barsby",
+                "name": "Gregg Barsby",
+                "manufacturer": "Innova",
+                "place": 6,
+                "weighted_points": 7.0
+              },
+              {
+                "slug": "nicholas-gill",
+                "name": "Nicholas Gill",
+                "manufacturer": "Discraft",
+                "place": 9,
+                "weighted_points": 7.0
+              }
+            ]
+          },
+          {
             "id": "las-vegas-challenge-presented-by-innova",
             "name": "Las Vegas Challenge presented by Innova",
             "tier": "A",
@@ -40899,46 +40998,6 @@
                 "weighted_points": 7.0
               }
             ]
-          },
-          {
-            "id": "the-fight-round-9",
-            "name": "The Fight Round 9",
-            "tier": "A",
-            "tour": "",
-            "month": "Nov",
-            "level": "a_tier",
-            "multiplier": 0.35,
-            "entries": 3,
-            "winner": {
-              "slug": "corey-ellis",
-              "name": "Corey Ellis",
-              "manufacturer": "Unknown",
-              "place": 1,
-              "weighted_points": 35.0
-            },
-            "top_finishes": [
-              {
-                "slug": "corey-ellis",
-                "name": "Corey Ellis",
-                "manufacturer": "Unknown",
-                "place": 1,
-                "weighted_points": 35.0
-              },
-              {
-                "slug": "raven-newsom",
-                "name": "Raven Newsom",
-                "manufacturer": "MVP",
-                "place": 2,
-                "weighted_points": 26.2
-              },
-              {
-                "slug": "matt-hammersten",
-                "name": "Matt Hammersten",
-                "manufacturer": "Prodigy",
-                "place": 3,
-                "weighted_points": 19.2
-              }
-            ]
           }
         ]
       }
@@ -40949,11 +41008,11 @@
       "year": "2026",
       "player_count": 195,
       "tour_player_count": 141,
-      "event_count": 167,
+      "event_count": 168,
       "events_by_level": {
         "major": 10,
         "elite": 18,
-        "a_tier": 139
+        "a_tier": 140
       },
       "players": [
         {
@@ -44591,6 +44650,85 @@
           "tour_rank": 46
         },
         {
+          "slug": "rebecca-minnick",
+          "name": "Rebecca Minnick",
+          "dgpt_rank": 115,
+          "manufacturer": "Unknown",
+          "dgpt_points": 29.0,
+          "dgpt_points_gain": 0.0,
+          "tour_weighted_points": 324.6,
+          "wins": 2,
+          "podiums": 7,
+          "top10": 14,
+          "tour_starts": 23,
+          "by_level": {
+            "major": {
+              "starts": 2,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 44.0
+            },
+            "elite": {
+              "starts": 2,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 15.0
+            },
+            "a_tier": {
+              "starts": 19,
+              "wins": 2,
+              "podiums": 7,
+              "top10": 14,
+              "points": 265.6
+            }
+          },
+          "recent_results": [
+            {
+              "event_key": "traveling-chains-pr-and-go-throw-presents-playa-",
+              "event": "Traveling Chains PR and Go Throw Presents Playa Lucia Open '",
+              "month": "Dec",
+              "place": 7,
+              "level": "a_tier",
+              "weighted_points": 7.0
+            },
+            {
+              "event_key": "las-vegas-challenge-presented-by-innova",
+              "event": "Las Vegas Challenge presented by Innova",
+              "month": "Nov",
+              "place": 3,
+              "level": "a_tier",
+              "weighted_points": 19.2
+            },
+            {
+              "event_key": "2026-innova-discs-myrtle-beach-open",
+              "event": "2026 Innova Discs Myrtle Beach Open",
+              "month": "Nov",
+              "place": 18,
+              "level": "a_tier",
+              "weighted_points": 2.8
+            },
+            {
+              "event_key": "the-maine-state-championships-elevated-by-though",
+              "event": "The Maine State Championships Elevated by Thought Space Athl",
+              "month": "Oct",
+              "place": 9,
+              "level": "a_tier",
+              "weighted_points": 7.0
+            },
+            {
+              "event_key": "2026-mvp-music-city-open-all-divisions-plus-dgpt",
+              "event": "2026 MVP Music City Open - All Divisions plus DGPT Q-Series",
+              "month": "Sep",
+              "place": 2,
+              "level": "a_tier",
+              "weighted_points": 26.2
+            }
+          ],
+          "tour_rank": 47
+        },
+        {
           "slug": "danik-hart",
           "name": "Dani K. Hart",
           "dgpt_rank": 26,
@@ -44667,7 +44805,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 47
+          "tour_rank": 48
         },
         {
           "slug": "zoe-andyke",
@@ -44746,7 +44884,7 @@
               "weighted_points": 26.2
             }
           ],
-          "tour_rank": 48
+          "tour_rank": 49
         },
         {
           "slug": "idaemilie-nesse",
@@ -44823,85 +44961,6 @@
               "place": 35,
               "level": "major",
               "weighted_points": 12.0
-            }
-          ],
-          "tour_rank": 49
-        },
-        {
-          "slug": "rebecca-minnick",
-          "name": "Rebecca Minnick",
-          "dgpt_rank": 115,
-          "manufacturer": "Unknown",
-          "dgpt_points": 29.0,
-          "dgpt_points_gain": 0.0,
-          "tour_weighted_points": 298.4,
-          "wins": 2,
-          "podiums": 6,
-          "top10": 12,
-          "tour_starts": 21,
-          "by_level": {
-            "major": {
-              "starts": 2,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 44.0
-            },
-            "elite": {
-              "starts": 2,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 15.0
-            },
-            "a_tier": {
-              "starts": 17,
-              "wins": 2,
-              "podiums": 6,
-              "top10": 12,
-              "points": 239.4
-            }
-          },
-          "recent_results": [
-            {
-              "event_key": "2026-innova-discs-myrtle-beach-open",
-              "event": "2026 Innova Discs Myrtle Beach Open",
-              "month": "Nov",
-              "place": 18,
-              "level": "a_tier",
-              "weighted_points": 2.8
-            },
-            {
-              "event_key": "the-maine-state-championships-elevated-by-though",
-              "event": "The Maine State Championships Elevated by Thought Space Athl",
-              "month": "Oct",
-              "place": 9,
-              "level": "a_tier",
-              "weighted_points": 7.0
-            },
-            {
-              "event_key": "2026-mvp-music-city-open-all-divisions-plus-dgpt",
-              "event": "2026 MVP Music City Open - All Divisions plus DGPT Q-Series",
-              "month": "Sep",
-              "place": 2,
-              "level": "a_tier",
-              "weighted_points": 26.2
-            },
-            {
-              "event_key": "2026-pdga-amateur-disc-golf-world-championships",
-              "event": "2026 PDGA Amateur Disc Golf World Championships",
-              "month": "Aug",
-              "place": 27,
-              "level": "major",
-              "weighted_points": 12.0
-            },
-            {
-              "event_key": "discraft-s-ledgestone-open-presented-by-z-ca",
-              "event": "Discraft's Ledgestone Open presented by Z\u00fcca",
-              "month": "Jul",
-              "place": 4,
-              "level": "a_tier",
-              "weighted_points": 12.2
             }
           ],
           "tour_rank": 50
@@ -47016,85 +47075,6 @@
           "tour_rank": 77
         },
         {
-          "slug": "trinity-bryant",
-          "name": "Trinity Bryant",
-          "dgpt_rank": 50,
-          "manufacturer": "Unknown",
-          "dgpt_points": 321.0,
-          "dgpt_points_gain": 0.0,
-          "tour_weighted_points": 129.1,
-          "wins": 0,
-          "podiums": 0,
-          "top10": 0,
-          "tour_starts": 15,
-          "by_level": {
-            "major": {
-              "starts": 3,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 36.0
-            },
-            "elite": {
-              "starts": 10,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 87.5
-            },
-            "a_tier": {
-              "starts": 2,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 5.6
-            }
-          },
-          "recent_results": [
-            {
-              "event_key": "playoffs-green-mountain-championship-presented-b",
-              "event": "Playoffs - Green Mountain Championship presented by Discmani",
-              "month": "Sep",
-              "place": 42,
-              "level": "elite",
-              "weighted_points": 7.5
-            },
-            {
-              "event_key": "lws-open-at-idlewild",
-              "event": "LWS Open at Idlewild",
-              "month": "Sep",
-              "place": 28,
-              "level": "elite",
-              "weighted_points": 7.5
-            },
-            {
-              "event_key": "2026-dgpt-doubles-championship-at-the-preserve-p",
-              "event": "2026 DGPT Doubles Championship at The Preserve presented by ",
-              "month": "Aug",
-              "place": 13,
-              "level": "elite",
-              "weighted_points": 20.0
-            },
-            {
-              "event_key": "2026-pdga-professional-disc-golf-world-champions",
-              "event": "2026 PDGA Professional Disc Golf World Championships present",
-              "month": "Aug",
-              "place": 66,
-              "level": "major",
-              "weighted_points": 12.0
-            },
-            {
-              "event_key": "2026-pdga-united-states-women-s-disc-golf-champi",
-              "event": "2026 PDGA United States Women's Disc Golf Championships",
-              "month": "Jul",
-              "place": 52,
-              "level": "major",
-              "weighted_points": 12.0
-            }
-          ],
-          "tour_rank": 78
-        },
-        {
           "slug": "madison-tomaino",
           "name": "Madison Tomaino",
           "dgpt_rank": 73,
@@ -47169,6 +47149,85 @@
               "place": 37,
               "level": "elite",
               "weighted_points": 7.5
+            }
+          ],
+          "tour_rank": 78
+        },
+        {
+          "slug": "trinity-bryant",
+          "name": "Trinity Bryant",
+          "dgpt_rank": 50,
+          "manufacturer": "Unknown",
+          "dgpt_points": 321.0,
+          "dgpt_points_gain": 0.0,
+          "tour_weighted_points": 121.6,
+          "wins": 0,
+          "podiums": 0,
+          "top10": 0,
+          "tour_starts": 14,
+          "by_level": {
+            "major": {
+              "starts": 3,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 36.0
+            },
+            "elite": {
+              "starts": 9,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 80.0
+            },
+            "a_tier": {
+              "starts": 2,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 5.6
+            }
+          },
+          "recent_results": [
+            {
+              "event_key": "playoffs-green-mountain-championship-presented-b",
+              "event": "Playoffs - Green Mountain Championship presented by Discmani",
+              "month": "Sep",
+              "place": 42,
+              "level": "elite",
+              "weighted_points": 7.5
+            },
+            {
+              "event_key": "lws-open-at-idlewild",
+              "event": "LWS Open at Idlewild",
+              "month": "Sep",
+              "place": 28,
+              "level": "elite",
+              "weighted_points": 7.5
+            },
+            {
+              "event_key": "2026-dgpt-doubles-championship-at-the-preserve-p",
+              "event": "2026 DGPT Doubles Championship at The Preserve presented by ",
+              "month": "Aug",
+              "place": 13,
+              "level": "elite",
+              "weighted_points": 20.0
+            },
+            {
+              "event_key": "2026-pdga-professional-disc-golf-world-champions",
+              "event": "2026 PDGA Professional Disc Golf World Championships present",
+              "month": "Aug",
+              "place": 66,
+              "level": "major",
+              "weighted_points": 12.0
+            },
+            {
+              "event_key": "2026-pdga-united-states-women-s-disc-golf-champi",
+              "event": "2026 PDGA United States Women's Disc Golf Championships",
+              "month": "Jul",
+              "place": 52,
+              "level": "major",
+              "weighted_points": 12.0
             }
           ],
           "tour_rank": 79
@@ -51250,6 +51309,32 @@
       ],
       "events": [
         {
+          "id": "traveling-chains-pr-and-go-throw-presents-playa-",
+          "name": "Traveling Chains PR and Go Throw Presents Playa Lucia Open '",
+          "tier": "A",
+          "tour": "",
+          "month": "Dec",
+          "level": "a_tier",
+          "multiplier": 0.35,
+          "entries": 1,
+          "winner": {
+            "slug": "rebecca-minnick",
+            "name": "Rebecca Minnick",
+            "manufacturer": "Unknown",
+            "place": 7,
+            "weighted_points": 7.0
+          },
+          "top_finishes": [
+            {
+              "slug": "rebecca-minnick",
+              "name": "Rebecca Minnick",
+              "manufacturer": "Unknown",
+              "place": 7,
+              "weighted_points": 7.0
+            }
+          ]
+        },
+        {
           "id": "las-vegas-challenge-presented-by-innova",
           "name": "Las Vegas Challenge presented by Innova",
           "tier": "A",
@@ -51257,7 +51342,7 @@
           "month": "Nov",
           "level": "a_tier",
           "multiplier": 0.35,
-          "entries": 3,
+          "entries": 4,
           "winner": {
             "slug": "ohn-scoggins",
             "name": "Ohn Scoggins",
@@ -51284,6 +51369,13 @@
               "slug": "taylor-chocek",
               "name": "Taylor Chocek",
               "manufacturer": "Discraft",
+              "place": 3,
+              "weighted_points": 19.2
+            },
+            {
+              "slug": "rebecca-minnick",
+              "name": "Rebecca Minnick",
+              "manufacturer": "Unknown",
               "place": 3,
               "weighted_points": 19.2
             }
@@ -56207,7 +56299,7 @@
           "month": "May",
           "level": "elite",
           "multiplier": 2.5,
-          "entries": 45,
+          "entries": 44,
           "winner": {
             "slug": "holyn-handley",
             "name": "Holyn Handley",
@@ -58056,6 +58148,32 @@
         },
         "recent_events": [
           {
+            "id": "traveling-chains-pr-and-go-throw-presents-playa-",
+            "name": "Traveling Chains PR and Go Throw Presents Playa Lucia Open '",
+            "tier": "A",
+            "tour": "",
+            "month": "Dec",
+            "level": "a_tier",
+            "multiplier": 0.35,
+            "entries": 1,
+            "winner": {
+              "slug": "rebecca-minnick",
+              "name": "Rebecca Minnick",
+              "manufacturer": "Unknown",
+              "place": 7,
+              "weighted_points": 7.0
+            },
+            "top_finishes": [
+              {
+                "slug": "rebecca-minnick",
+                "name": "Rebecca Minnick",
+                "manufacturer": "Unknown",
+                "place": 7,
+                "weighted_points": 7.0
+              }
+            ]
+          },
+          {
             "id": "las-vegas-challenge-presented-by-innova",
             "name": "Las Vegas Challenge presented by Innova",
             "tier": "A",
@@ -58063,7 +58181,7 @@
             "month": "Nov",
             "level": "a_tier",
             "multiplier": 0.35,
-            "entries": 3,
+            "entries": 4,
             "winner": {
               "slug": "ohn-scoggins",
               "name": "Ohn Scoggins",
@@ -58090,6 +58208,13 @@
                 "slug": "taylor-chocek",
                 "name": "Taylor Chocek",
                 "manufacturer": "Discraft",
+                "place": 3,
+                "weighted_points": 19.2
+              },
+              {
+                "slug": "rebecca-minnick",
+                "name": "Rebecca Minnick",
+                "manufacturer": "Unknown",
                 "place": 3,
                 "weighted_points": 19.2
               }
@@ -58172,60 +58297,6 @@
                 "manufacturer": "Unknown",
                 "place": 3,
                 "weighted_points": 19.2
-              }
-            ]
-          },
-          {
-            "id": "2026-innova-discs-myrtle-beach-open",
-            "name": "2026 Innova Discs Myrtle Beach Open",
-            "tier": "A",
-            "tour": "",
-            "month": "Nov",
-            "level": "a_tier",
-            "multiplier": 0.35,
-            "entries": 10,
-            "winner": {
-              "slug": "mj-gager",
-              "name": "MJ Gager",
-              "manufacturer": "Unknown",
-              "place": 1,
-              "weighted_points": 35.0
-            },
-            "top_finishes": [
-              {
-                "slug": "mj-gager",
-                "name": "MJ Gager",
-                "manufacturer": "Unknown",
-                "place": 1,
-                "weighted_points": 35.0
-              },
-              {
-                "slug": "sarah-hokom",
-                "name": "Sarah Hokom",
-                "manufacturer": "MVP",
-                "place": 2,
-                "weighted_points": 26.2
-              },
-              {
-                "slug": "ann-deputy",
-                "name": "Ann Deputy",
-                "manufacturer": "Unknown",
-                "place": 2,
-                "weighted_points": 26.2
-              },
-              {
-                "slug": "rebecca-cox",
-                "name": "Rebecca Cox",
-                "manufacturer": "Latitude 64",
-                "place": 4,
-                "weighted_points": 12.2
-              },
-              {
-                "slug": "eva-lutsenko",
-                "name": "Eva Lutsenko",
-                "manufacturer": "Unknown",
-                "place": 4,
-                "weighted_points": 12.2
               }
             ]
           }

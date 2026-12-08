@@ -1026,6 +1026,22 @@
   ],
   "adrian-chevalier": [
     {
+      "event": "3rd Annual Thanksgiving Throwdown at Fox Prairie",
+      "event_key": "3rd-annual-thanksgiving-throwdown-at-fox-prairie",
+      "month": "Nov",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "The Highland Open 2026 - Sponsored by Discmania",
+      "event_key": "the-highland-open-2026-sponsored-by-discmania",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "Nevada Open sponsored by Prodigy Discs",
       "event_key": "nevada-open-sponsored-by-prodigy-discs",
       "month": "Nov",
@@ -3997,6 +4013,14 @@
   ],
   "andrew-martin": [
     {
+      "event": "The Pot of Gold",
+      "event_key": "the-pot-of-gold",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "Hell or High Water - The Reservoir Reach",
       "event_key": "hell-or-high-water-the-reservoir-reach",
       "month": "Nov",
@@ -5924,6 +5948,14 @@
     }
   ],
   "anthony-barela": [
+    {
+      "event": "The EoS Fitness Fall Classic",
+      "event_key": "the-eos-fitness-fall-classic",
+      "month": "Nov",
+      "place": 2,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "Las Vegas Challenge presented by Innova",
       "event_key": "las-vegas-challenge-presented-by-innova",
@@ -8944,6 +8976,14 @@
   ],
   "blaz-petrovic": [
     {
+      "event": "Jingle Hills",
+      "event_key": "jingle-hills",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "GC Enzesfeld Open 2026",
       "event_key": "gc-enzesfeld-open-2026",
       "month": "Nov",
@@ -10924,6 +10964,14 @@
       "tour": ""
     },
     {
+      "event": "Coral Fall Classic sponsored by Coral Swimming Pool Supply Co/pow",
+      "event_key": "coral-fall-classic-sponsored-by-coral-swimming-p",
+      "month": "Sep",
+      "place": 3,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "2026 PDGA Professional Disc Golf World Championships presented by",
       "event_key": "2026-pdga-professional-disc-golf-world-champions",
       "month": "Aug",
@@ -12028,6 +12076,14 @@
   ],
   "cam-rico": [
     {
+      "event": "2026 SoCal Championships Presented by Innova & Legacy - Pros",
+      "event_key": "2026-socal-championships-presented-by-innova-leg",
+      "month": "Nov",
+      "place": 5,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "Las Vegas Challenge presented by Innova",
       "event_key": "las-vegas-challenge-presented-by-innova",
       "month": "Nov",
@@ -12667,6 +12723,14 @@
       "event_key": "21st-annual-four-states-open-sponsored-by-patrio",
       "month": "Sep",
       "place": 3,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "Coral Fall Classic sponsored by Coral Swimming Pool Supply Co/pow",
+      "event_key": "coral-fall-classic-sponsored-by-coral-swimming-p",
+      "month": "Sep",
+      "place": 16,
       "tier": "A",
       "tour": ""
     },
@@ -16527,6 +16591,14 @@
   ],
   "colton-lawless": [
     {
+      "event": "2nd Annual Rogers Railway Open Presented by Meridian and Armory D",
+      "event_key": "2nd-annual-rogers-railway-open-presented-by-meri",
+      "month": "Dec",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "13th Annual Crosstown Throwdown",
       "event_key": "13th-annual-crosstown-throwdown",
       "month": "Oct",
@@ -18792,6 +18864,14 @@
       "tour": ""
     },
     {
+      "event": "Rocklin Fall Tags",
+      "event_key": "rocklin-fall-tags",
+      "month": "Sep",
+      "place": 5,
+      "tier": "L",
+      "tour": ""
+    },
+    {
       "event": "Protopipe Presents The Brooktrails Open Supported by Innova",
       "event_key": "protopipe-presents-the-brooktrails-open-supporte",
       "month": "Sep",
@@ -18930,6 +19010,14 @@
     }
   ],
   "david-konoplev": [
+    {
+      "event": "All Day Disc Golf Presents the Downpour at Dabney",
+      "event_key": "all-day-disc-golf-presents-the-downpour-at-dabne",
+      "month": "Nov",
+      "place": 5,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "Las Vegas Challenge presented by Innova",
       "event_key": "las-vegas-challenge-presented-by-innova",
@@ -21214,6 +21302,14 @@
     }
   ],
   "elaine-king": [
+    {
+      "event": "Ledgestone Presents: The 2026 UNC Children's Hospital NICU Fundra",
+      "event_key": "ledgestone-presents-the-2026-unc-children-s-hosp",
+      "month": "Nov",
+      "place": 3,
+      "tier": "XC",
+      "tour": ""
+    },
     {
       "event": "Jewels of the Blue Ridge (CEP Charity - Rated)",
       "event_key": "jewels-of-the-blue-ridge-cep-charity-rated",
@@ -29561,6 +29657,22 @@
   ],
   "george-beno": [
     {
+      "event": "3 Birdies in a Row",
+      "event_key": "3-birdies-in-a-row",
+      "month": "Nov",
+      "place": 3,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Turkey & Chains (22nd Helping)(Low Entry Fee)",
+      "event_key": "turkey-chains-22nd-helping-low-entry-fee",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "Chainstar Massacre - Wolrd:ish Locust",
       "event_key": "chainstar-massacre-wolrd-ish-locust",
       "month": "Oct",
@@ -29931,6 +30043,14 @@
   "graham-fuller": [],
   "gregg-barsby": [
     {
+      "event": "Traveling Chains PR and Go Throw Presents Playa Lucia Open '26 po",
+      "event_key": "traveling-chains-pr-and-go-throw-presents-playa-",
+      "month": "Dec",
+      "place": 6,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "Las Vegas Challenge presented by Innova",
       "event_key": "las-vegas-challenge-presented-by-innova",
       "month": "Nov",
@@ -30029,6 +30149,22 @@
   ],
   "gry-nagel-279466": [],
   "gt-hancock": [
+    {
+      "event": "Smoking Chains Open",
+      "event_key": "smoking-chains-open",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "2026 Oklahoma State Championships, Presented By Innova",
+      "event_key": "2026-oklahoma-state-championships-presented-by-i",
+      "month": "Nov",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "Dynamic Discs Presents the Hyzer Olympics - 2026 Dirty Dozen Tour",
       "event_key": "dynamic-discs-presents-the-hyzer-olympics-2026-d",
@@ -32418,11 +32554,27 @@
   ],
   "herbert-grnsteidl": [
     {
+      "event": "Wiener Landesmeisterschaften 2026",
+      "event_key": "wiener-landesmeisterschaften-2026",
+      "month": "Nov",
+      "place": 11,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "GC Enzesfeld Open 2026",
       "event_key": "gc-enzesfeld-open-2026",
       "month": "Nov",
       "place": 7,
       "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "\u00d6sterreichische Doubles Staatsmeisterschaften 2026",
+      "event_key": "sterreichische-doubles-staatsmeisterschaften-202",
+      "month": "Nov",
+      "place": 7,
+      "tier": "XC",
       "tour": ""
     },
     {
@@ -37545,6 +37697,14 @@
   ],
   "jason-sosnowski": [
     {
+      "event": "'Round the Outside (Flex Start)",
+      "event_key": "round-the-outside-flex-start",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "2026 PDGA Professional Disc Golf World Championships presented by",
       "event_key": "2026-pdga-professional-disc-golf-world-champions",
       "month": "Aug",
@@ -38627,6 +38787,14 @@
     }
   ],
   "jeremiah-kraus": [
+    {
+      "event": "Crossover Fall Fling - An Idlewild Thanksgiving 2026",
+      "event_key": "crossover-fall-fling-an-idlewild-thanksgiving-20",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "Hell or High Water - The Reservoir Reach",
       "event_key": "hell-or-high-water-the-reservoir-reach",
@@ -45045,6 +45213,14 @@
   ],
   "kieran-atkinson": [],
   "kirby-snyder": [
+    {
+      "event": "SeaTac Slowdown 4 Presented by Emerald City Discs",
+      "event_key": "seatac-slowdown-4-presented-by-emerald-city-disc",
+      "month": "Nov",
+      "place": 4,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "Las Vegas Challenge presented by Innova",
       "event_key": "las-vegas-challenge-presented-by-innova",
@@ -53722,6 +53898,14 @@
   ],
   "matthew-henderson": [
     {
+      "event": "Snake & Lake 2026 Presented by the Sarasota Sky Pilots",
+      "event_key": "snake-lake-2026-presented-by-the-sarasota-sky-pi",
+      "month": "Dec",
+      "place": 9,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "The 2026 Lake County Trailblazer Sponsored by Dynamic Discs",
       "event_key": "the-2026-lake-county-trailblazer-sponsored-by-dy",
       "month": "Nov",
@@ -57815,6 +57999,14 @@
   "netta-leppaho": [],
   "nicholas-gill": [
     {
+      "event": "Traveling Chains PR and Go Throw Presents Playa Lucia Open '26 po",
+      "event_key": "traveling-chains-pr-and-go-throw-presents-playa-",
+      "month": "Dec",
+      "place": 9,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "GRDOD FALL COLOR CLASSIC",
       "event_key": "grdod-fall-color-classic",
       "month": "Oct",
@@ -58680,6 +58872,14 @@
     }
   ],
   "nid-ovathanasin": [
+    {
+      "event": "Snake & Lake 2026 Presented by the Sarasota Sky Pilots",
+      "event_key": "snake-lake-2026-presented-by-the-sarasota-sky-pi",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "The 2026 Lake County Trailblazer Sponsored by Dynamic Discs",
       "event_key": "the-2026-lake-county-trailblazer-sponsored-by-dy",
@@ -61509,6 +61709,14 @@
   "parker-austin": [],
   "parker-welck": [
     {
+      "event": "The EoS Fitness Fall Classic",
+      "event_key": "the-eos-fitness-fall-classic",
+      "month": "Nov",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "Las Vegas Challenge presented by Innova",
       "event_key": "las-vegas-challenge-presented-by-innova",
       "month": "Nov",
@@ -64226,6 +64434,30 @@
     }
   ],
   "rebecca-minnick": [
+    {
+      "event": "Traveling Chains PR and Go Throw Presents Playa Lucia Open '26 po",
+      "event_key": "traveling-chains-pr-and-go-throw-presents-playa-",
+      "month": "Dec",
+      "place": 7,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "Leftovers Picnic",
+      "event_key": "leftovers-picnic",
+      "month": "Nov",
+      "place": 3,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Las Vegas Challenge presented by Innova",
+      "event_key": "las-vegas-challenge-presented-by-innova",
+      "month": "Nov",
+      "place": 3,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "2026 Innova Discs Myrtle Beach Open",
       "event_key": "2026-innova-discs-myrtle-beach-open",
@@ -67832,6 +68064,22 @@
   ],
   "scott-stokely": [
     {
+      "event": "Uruguay Open Championship 2026 by discgolf.lat",
+      "event_key": "uruguay-open-championship-2026-by-discgolf-lat",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Argentina Open Championship 2026 by discgolf.lat",
+      "event_key": "argentina-open-championship-2026-by-discgolf-lat",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "2026 DGPT Doubles Championship at The Preserve presented by Simon",
       "event_key": "2026-dgpt-doubles-championship-at-the-preserve-p",
       "month": "Aug",
@@ -67841,6 +68089,22 @@
     }
   ],
   "scott-withers": [
+    {
+      "event": "SOWS 2026-2027 Indian Mary Pro Day",
+      "event_key": "sows-2026-2027-indian-mary-pro-day",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "SOWS 2026-2027 Lake Selmac Pro Day",
+      "event_key": "sows-2026-2027-lake-selmac-pro-day",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "Las Vegas Challenge presented by Innova",
       "event_key": "las-vegas-challenge-presented-by-innova",
@@ -70382,6 +70646,14 @@
     }
   ],
   "stephen-becker": [
+    {
+      "event": "Flexstravaganza Series #1 - Highview Park Disc Golf Course",
+      "event_key": "flexstravaganza-series-1-highview-park-disc-golf",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "The Great Pumpkin Bowl Presented By Olmsted Parks Conservancy",
       "event_key": "the-great-pumpkin-bowl-presented-by-olmsted-park",
@@ -74854,15 +75126,6 @@
       "place": 18,
       "tier": "A",
       "tour": ""
-    },
-    {
-      "event": "DGPT+ OTB Open by MVP Disc Sports",
-      "event_key": "otb-open-by-mvp-disc-sports",
-      "month": "May",
-      "place": 26,
-      "source": "pdga:96409",
-      "tier": "NT",
-      "tour": "DGPT"
     }
   ],
   "tristan-cook": [
@@ -76701,6 +76964,14 @@
   ],
   "wynn-coggin": [],
   "xaelen-nash": [
+    {
+      "event": "2026 SoCal Championships Presented by Innova & Legacy - Pros",
+      "event_key": "2026-socal-championships-presented-by-innova-leg",
+      "month": "Nov",
+      "place": 3,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "Las Vegas Challenge presented by Innova",
       "event_key": "las-vegas-challenge-presented-by-innova",
