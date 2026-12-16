@@ -32,7 +32,7 @@
       "major_win": 400.0
     }
   },
-  "updated_at": "2026-12-15T13:07:55.468354+00:00",
+  "updated_at": "2026-12-16T06:15:12.499483+00:00",
   "divisions": {
     "MPO": {
       "division": "MPO",
@@ -10784,6 +10784,85 @@
           "tour_rank": 136
         },
         {
+          "slug": "jj-campbell",
+          "name": "J.J. Campbell",
+          "dgpt_rank": 122,
+          "manufacturer": "Unknown",
+          "dgpt_points": 80.87,
+          "dgpt_points_gain": 0.0,
+          "tour_weighted_points": 123.5,
+          "wins": 0,
+          "podiums": 0,
+          "top10": 6,
+          "tour_starts": 17,
+          "by_level": {
+            "major": {
+              "starts": 1,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 12.0
+            },
+            "elite": {
+              "starts": 7,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 52.5
+            },
+            "a_tier": {
+              "starts": 9,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 6,
+              "points": 59.0
+            }
+          },
+          "recent_results": [
+            {
+              "event_key": "15th-annual-chain-hawk-open",
+              "event": "15th Annual Chain Hawk Open",
+              "month": "Dec",
+              "place": 9,
+              "level": "a_tier",
+              "weighted_points": 7.0
+            },
+            {
+              "event_key": "2026-jacksonville-open-sponsored-by-dynamic-disc",
+              "event": "2026 Jacksonville Open Sponsored by Dynamic Discs",
+              "month": "Nov",
+              "place": 18,
+              "level": "a_tier",
+              "weighted_points": 2.8
+            },
+            {
+              "event_key": "climo-open-at-the-big-rip-dgpt-q-series",
+              "event": "Climo Open at the Big Rip (DGPT Q-Series)",
+              "month": "Nov",
+              "place": 4,
+              "level": "a_tier",
+              "weighted_points": 12.2
+            },
+            {
+              "event_key": "lws-open-at-idlewild",
+              "event": "LWS Open at Idlewild",
+              "month": "Sep",
+              "place": 88,
+              "level": "elite",
+              "weighted_points": 7.5
+            },
+            {
+              "event_key": "2026-pdga-professional-disc-golf-world-champions",
+              "event": "2026 PDGA Professional Disc Golf World Championships present",
+              "month": "Aug",
+              "place": 65,
+              "level": "major",
+              "weighted_points": 12.0
+            }
+          ],
+          "tour_rank": 137
+        },
+        {
           "slug": "jakub-knpek",
           "name": "Jakub Kn\u00e1pek",
           "dgpt_rank": 98,
@@ -10860,7 +10939,7 @@
               "weighted_points": 1.0
             }
           ],
-          "tour_rank": 137
+          "tour_rank": 138
         },
         {
           "slug": "carter-ahrens",
@@ -10939,7 +11018,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 138
+          "tour_rank": 139
         },
         {
           "slug": "kevin-kieferiii",
@@ -11018,7 +11097,7 @@
               "weighted_points": 2.8
             }
           ],
-          "tour_rank": 139
+          "tour_rank": 140
         },
         {
           "slug": "emmanuel-torres",
@@ -11097,7 +11176,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 140
+          "tour_rank": 141
         },
         {
           "slug": "linus-carlsson",
@@ -11172,85 +11251,6 @@
               "event": "Ale Open presented by Discraft",
               "month": "Jul",
               "place": 51,
-              "level": "elite",
-              "weighted_points": 7.5
-            }
-          ],
-          "tour_rank": 141
-        },
-        {
-          "slug": "jj-campbell",
-          "name": "J.J. Campbell",
-          "dgpt_rank": 122,
-          "manufacturer": "Unknown",
-          "dgpt_points": 80.87,
-          "dgpt_points_gain": 0.0,
-          "tour_weighted_points": 116.5,
-          "wins": 0,
-          "podiums": 0,
-          "top10": 5,
-          "tour_starts": 16,
-          "by_level": {
-            "major": {
-              "starts": 1,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 12.0
-            },
-            "elite": {
-              "starts": 7,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 52.5
-            },
-            "a_tier": {
-              "starts": 8,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 5,
-              "points": 52.0
-            }
-          },
-          "recent_results": [
-            {
-              "event_key": "2026-jacksonville-open-sponsored-by-dynamic-disc",
-              "event": "2026 Jacksonville Open Sponsored by Dynamic Discs",
-              "month": "Nov",
-              "place": 18,
-              "level": "a_tier",
-              "weighted_points": 2.8
-            },
-            {
-              "event_key": "climo-open-at-the-big-rip-dgpt-q-series",
-              "event": "Climo Open at the Big Rip (DGPT Q-Series)",
-              "month": "Nov",
-              "place": 4,
-              "level": "a_tier",
-              "weighted_points": 12.2
-            },
-            {
-              "event_key": "lws-open-at-idlewild",
-              "event": "LWS Open at Idlewild",
-              "month": "Sep",
-              "place": 88,
-              "level": "elite",
-              "weighted_points": 7.5
-            },
-            {
-              "event_key": "2026-pdga-professional-disc-golf-world-champions",
-              "event": "2026 PDGA Professional Disc Golf World Championships present",
-              "month": "Aug",
-              "place": 65,
-              "level": "major",
-              "weighted_points": 12.0
-            },
-            {
-              "event_key": "ledgestone-open",
-              "event": "Ledgestone Open",
-              "month": "Jul",
-              "place": 108,
               "level": "elite",
               "weighted_points": 7.5
             }
@@ -31068,7 +31068,7 @@
           "month": "Dec",
           "level": "a_tier",
           "multiplier": 0.35,
-          "entries": 9,
+          "entries": 10,
           "winner": {
             "slug": "chandler-kramer",
             "name": "Chandler Kramer",
@@ -42179,7 +42179,7 @@
             "month": "Dec",
             "level": "a_tier",
             "multiplier": 0.35,
-            "entries": 9,
+            "entries": 10,
             "winner": {
               "slug": "chandler-kramer",
               "name": "Chandler Kramer",

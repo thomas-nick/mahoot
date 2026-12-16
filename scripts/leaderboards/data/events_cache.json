@@ -14409,6 +14409,30 @@
   "ceci-vollbrecht": [],
   "chad-sherbert": [
     {
+      "event": "The Magnolia Classic",
+      "event_key": "the-magnolia-classic",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "10th Annual Raleigh Winter Classic",
+      "event_key": "10th-annual-raleigh-winter-classic",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "28th Annual Turkey Shoot",
+      "event_key": "28th-annual-turkey-shoot",
+      "month": "Nov",
+      "place": 2,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "Climo Open at the Big Rip (DGPT Q-Series)",
       "event_key": "climo-open-at-the-big-rip-dgpt-q-series",
       "month": "Nov",
@@ -41561,6 +41585,30 @@
   "jimmy-martinez": [],
   "jj-campbell": [
     {
+      "event": "A Christmas Tourney 4 Sponsored by Discraft",
+      "event_key": "a-christmas-tourney-4-sponsored-by-discraft",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "15th Annual Chain Hawk Open",
+      "event_key": "15th-annual-chain-hawk-open",
+      "month": "Dec",
+      "place": 9,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "Black Friday Flex with New Breed",
+      "event_key": "black-friday-flex-with-new-breed",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "2026 Jacksonville Open Sponsored by Dynamic Discs",
       "event_key": "2026-jacksonville-open-sponsored-by-dynamic-disc",
       "month": "Nov",
@@ -44287,6 +44335,22 @@
   ],
   "joshua-miller-3": [],
   "joshua-patin": [
+    {
+      "event": "13th Annual Birdies 4 Bikes Presented By: Goldman Equipment",
+      "event_key": "13th-annual-birdies-4-bikes-presented-by-goldman",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "28th Annual Turkey Shoot",
+      "event_key": "28th-annual-turkey-shoot",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "Climo Open at the Big Rip (DGPT Q-Series)",
       "event_key": "climo-open-at-the-big-rip-dgpt-q-series",
@@ -50897,6 +50961,22 @@
     }
   ],
   "logan-weiss": [
+    {
+      "event": "Whiskey Discs presents 2026 Capital City Crush",
+      "event_key": "whiskey-discs-presents-2026-capital-city-crush",
+      "month": "Dec",
+      "place": 4,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "2026 New Orleans Disc Golf Classic",
+      "event_key": "2026-new-orleans-disc-golf-classic",
+      "month": "Dec",
+      "place": 4,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "2026 Jacksonville Open Sponsored by Dynamic Discs",
       "event_key": "2026-jacksonville-open-sponsored-by-dynamic-disc",
@@ -76189,6 +76269,22 @@
     }
   ],
   "thunder-schultz": [
+    {
+      "event": "Whiskey Discs presents 2026 Capital City Crush",
+      "event_key": "whiskey-discs-presents-2026-capital-city-crush",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "2026 New Orleans Disc Golf Classic",
+      "event_key": "2026-new-orleans-disc-golf-classic",
+      "month": "Dec",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "2026 Jacksonville Open Sponsored by Dynamic Discs",
       "event_key": "2026-jacksonville-open-sponsored-by-dynamic-disc",
