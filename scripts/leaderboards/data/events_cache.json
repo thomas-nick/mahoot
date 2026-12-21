@@ -2800,6 +2800,14 @@
   "alex-anderson": [],
   "alex-banning": [
     {
+      "event": "Invasion of the Birdie Snatchers V presented by Innova",
+      "event_key": "invasion-of-the-birdie-snatchers-v-presented-by-",
+      "month": "Nov",
+      "place": 5,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "Maverick DG: Maverick Disc Golf Championship sponsored by Innova",
       "event_key": "maverick-dg-maverick-disc-golf-championship-spon",
       "month": "Nov",
@@ -5878,6 +5886,30 @@
   ],
   "anna-pinter": [
     {
+      "event": "2026 Holiday Doubles",
+      "event_key": "2026-holiday-doubles",
+      "month": "Dec",
+      "place": 1,
+      "tier": "U",
+      "tour": ""
+    },
+    {
+      "event": "Belch'n Turkey XXIV",
+      "event_key": "belch-n-turkey-xxiv",
+      "month": "Nov",
+      "place": 4,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "Black Friday edition of The King of I65 Flex Series at George War",
+      "event_key": "black-friday-edition-of-the-king-of-i65-flex-ser",
+      "month": "Nov",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "Chains on the Links XIII - Sponsored by Dynamic Discs",
       "event_key": "chains-on-the-links-xiii-sponsored-by-dynamic-di",
       "month": "Oct",
@@ -8366,6 +8398,22 @@
     }
   ],
   "ben-holding": [
+    {
+      "event": "15th Annual Chain Hawk Open",
+      "event_key": "15th-annual-chain-hawk-open",
+      "month": "Dec",
+      "place": 15,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "2026 DeBary Open (Gold) presented by Discgolfcenter.com",
+      "event_key": "2026-debary-open-gold-presented-by-discgolfcente",
+      "month": "Nov",
+      "place": 7,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "2026 Charleston Classic Supported by Innova",
       "event_key": "2026-charleston-classic-supported-by-innova",
@@ -11564,6 +11612,14 @@
     }
   ],
   "cale-leiviska": [
+    {
+      "event": "15th Annual Chain Hawk Open",
+      "event_key": "15th-annual-chain-hawk-open",
+      "month": "Dec",
+      "place": 19,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "DGPT - JomezPro Series Finale - Cactus Rock",
       "event_key": "jomezpro-series-finale-cactus-rock",
@@ -30764,6 +30820,14 @@
   ],
   "gavin-rathbun": [
     {
+      "event": "15th Annual Chain Hawk Open",
+      "event_key": "15th-annual-chain-hawk-open",
+      "month": "Dec",
+      "place": 39,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "The 2026 Lake County Clash presented by Dynamic Discs",
       "event_key": "the-2026-lake-county-clash-presented-by-dynamic-",
       "month": "Apr",
@@ -42707,6 +42771,14 @@
     }
   ],
   "john-fowler": [
+    {
+      "event": "Whiskey Discs presents 2026 Capital City Crush",
+      "event_key": "whiskey-discs-presents-2026-capital-city-crush",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "Climo Open at the Big Rip (DGPT Q-Series)",
       "event_key": "climo-open-at-the-big-rip-dgpt-q-series",
@@ -55746,6 +55818,14 @@
   "matt-doughten": [],
   "matt-hammersten": [
     {
+      "event": "The Nutcracker - Pros, MA1 and MA40",
+      "event_key": "the-nutcracker-pros-ma1-and-ma40",
+      "month": "Dec",
+      "place": 3,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "The Fight Round 9",
       "event_key": "the-fight-round-9",
       "month": "Nov",
@@ -56634,6 +56714,14 @@
     }
   ],
   "matthew-brown-1": [
+    {
+      "event": "South Carolina State Disc Golf Championship fueled by Adrenaline",
+      "event_key": "south-carolina-state-disc-golf-championship-fuel",
+      "month": "Dec",
+      "place": 14,
+      "tier": "XB",
+      "tour": ""
+    },
     {
       "event": "DGPT - JomezPro Series Finale - Cactus Rock",
       "event_key": "jomezpro-series-finale-cactus-rock",
@@ -68327,6 +68415,14 @@
   "riku-grhn": [],
   "robert-burridge": [
     {
+      "event": "Challenger VII Memorial Open",
+      "event_key": "challenger-vii-memorial-open",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "DGPT - JomezPro Series Finale - Cactus Rock",
       "event_key": "jomezpro-series-finale-cactus-rock",
       "month": "Nov",
@@ -69044,6 +69140,22 @@
   "ryan-clark-1": [],
   "ryan-hahn": [
     {
+      "event": "Craven Chains Classic 2026 Driven by Innova",
+      "event_key": "craven-chains-classic-2026-driven-by-innova",
+      "month": "Dec",
+      "place": 6,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "2026 Acorn Hill Fall Quarterly Presented by Innova",
+      "event_key": "2026-acorn-hill-fall-quarterly-presented-by-inno",
+      "month": "Nov",
+      "place": 2,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "Ledgestone Presents: The 2026 UNC Children's Hospital NICU Fundra",
       "event_key": "ledgestone-presents-the-2026-unc-children-s-hosp",
       "month": "Nov",
@@ -69074,6 +69186,14 @@
       "place": 84,
       "tier": "M",
       "tour": "Major"
+    },
+    {
+      "event": "Acorn Hill Fall League  (Flex Start)",
+      "event_key": "acorn-hill-fall-league-flex-start",
+      "month": "Sep",
+      "place": 3,
+      "tier": "L",
+      "tour": ""
     },
     {
       "event": "Discraft Presents: Spike Hyzer's 41st Sneeky Pete Classic",
@@ -70661,6 +70781,14 @@
   ],
   "sarah-hokom": [
     {
+      "event": "15th Annual Chain Hawk Open",
+      "event_key": "15th-annual-chain-hawk-open",
+      "month": "Dec",
+      "place": 3,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "2026 Charleston Classic Supported by Innova",
       "event_key": "2026-charleston-classic-supported-by-innova",
       "month": "Nov",
@@ -70816,6 +70944,14 @@
   "sarah-may": [],
   "sarah-wadsworth": [],
   "sawyer-barlow": [
+    {
+      "event": "Belch'n Turkey XXIV",
+      "event_key": "belch-n-turkey-xxiv",
+      "month": "Nov",
+      "place": 2,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "DGPT - JomezPro Series Finale - Cactus Rock",
       "event_key": "jomezpro-series-finale-cactus-rock",
@@ -79973,6 +80109,14 @@
     }
   ],
   "woods-mccue": [
+    {
+      "event": "15th Annual Chain Hawk Open",
+      "event_key": "15th-annual-chain-hawk-open",
+      "month": "Dec",
+      "place": 41,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "The Panhandle Open 10 Powered by Prodigy Disc",
       "event_key": "the-panhandle-open-10-powered-by-prodigy-disc",

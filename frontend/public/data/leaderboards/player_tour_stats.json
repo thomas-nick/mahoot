@@ -32,7 +32,7 @@
       "major_win": 400.0
     }
   },
-  "updated_at": "2026-12-16T06:15:12.499483+00:00",
+  "updated_at": "2026-12-21T23:24:51.315240+00:00",
   "divisions": {
     "MPO": {
       "division": "MPO",
@@ -2655,6 +2655,85 @@
           "tour_rank": 33
         },
         {
+          "slug": "cale-leiviska",
+          "name": "Cale Leiviska",
+          "dgpt_rank": 93,
+          "manufacturer": "Discraft",
+          "dgpt_points": 173.83,
+          "dgpt_points_gain": 0.0,
+          "tour_weighted_points": 490.0,
+          "wins": 6,
+          "podiums": 8,
+          "top10": 10,
+          "tour_starts": 16,
+          "by_level": {
+            "major": {
+              "starts": 3,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 1,
+              "points": 164.0
+            },
+            "elite": {
+              "starts": 3,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 1,
+              "points": 65.0
+            },
+            "a_tier": {
+              "starts": 10,
+              "wins": 6,
+              "podiums": 8,
+              "top10": 8,
+              "points": 261.0
+            }
+          },
+          "recent_results": [
+            {
+              "event_key": "15th-annual-chain-hawk-open",
+              "event": "15th Annual Chain Hawk Open",
+              "month": "Dec",
+              "place": 19,
+              "level": "a_tier",
+              "weighted_points": 2.8
+            },
+            {
+              "event_key": "jomezpro-series-finale-cactus-rock",
+              "event": "JomezPro Series Finale - Cactus Rock",
+              "month": "Nov",
+              "place": 3,
+              "level": "a_tier",
+              "weighted_points": 19.2
+            },
+            {
+              "event_key": "21st-annual-lake-superior-open",
+              "event": "21st Annual Lake Superior Open",
+              "month": "Oct",
+              "place": 1,
+              "level": "a_tier",
+              "weighted_points": 35.0
+            },
+            {
+              "event_key": "2026-united-states-disc-golf-championship",
+              "event": "2026 United States Disc Golf Championship",
+              "month": "Oct",
+              "place": 37,
+              "level": "major",
+              "weighted_points": 12.0
+            },
+            {
+              "event_key": "2026-pdga-masters-disc-golf-world-championships",
+              "event": "2026 PDGA Masters Disc Golf World Championships",
+              "month": "Sep",
+              "place": 4,
+              "level": "major",
+              "weighted_points": 140.0
+            }
+          ],
+          "tour_rank": 34
+        },
+        {
           "slug": "kyle-klein",
           "name": "Kyle Klein",
           "dgpt_rank": 34,
@@ -2729,85 +2808,6 @@
               "place": 42,
               "level": "elite",
               "weighted_points": 7.5
-            }
-          ],
-          "tour_rank": 34
-        },
-        {
-          "slug": "cale-leiviska",
-          "name": "Cale Leiviska",
-          "dgpt_rank": 93,
-          "manufacturer": "Discraft",
-          "dgpt_points": 173.83,
-          "dgpt_points_gain": 0.0,
-          "tour_weighted_points": 487.2,
-          "wins": 6,
-          "podiums": 8,
-          "top10": 10,
-          "tour_starts": 15,
-          "by_level": {
-            "major": {
-              "starts": 3,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 1,
-              "points": 164.0
-            },
-            "elite": {
-              "starts": 3,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 1,
-              "points": 65.0
-            },
-            "a_tier": {
-              "starts": 9,
-              "wins": 6,
-              "podiums": 8,
-              "top10": 8,
-              "points": 258.2
-            }
-          },
-          "recent_results": [
-            {
-              "event_key": "jomezpro-series-finale-cactus-rock",
-              "event": "JomezPro Series Finale - Cactus Rock",
-              "month": "Nov",
-              "place": 3,
-              "level": "a_tier",
-              "weighted_points": 19.2
-            },
-            {
-              "event_key": "21st-annual-lake-superior-open",
-              "event": "21st Annual Lake Superior Open",
-              "month": "Oct",
-              "place": 1,
-              "level": "a_tier",
-              "weighted_points": 35.0
-            },
-            {
-              "event_key": "2026-united-states-disc-golf-championship",
-              "event": "2026 United States Disc Golf Championship",
-              "month": "Oct",
-              "place": 37,
-              "level": "major",
-              "weighted_points": 12.0
-            },
-            {
-              "event_key": "2026-pdga-masters-disc-golf-world-championships",
-              "event": "2026 PDGA Masters Disc Golf World Championships",
-              "month": "Sep",
-              "place": 4,
-              "level": "major",
-              "weighted_points": 140.0
-            },
-            {
-              "event_key": "cedar-creek-open",
-              "event": "Cedar Creek Open",
-              "month": "Aug",
-              "place": 1,
-              "level": "a_tier",
-              "weighted_points": 35.0
             }
           ],
           "tour_rank": 35
@@ -5262,6 +5262,85 @@
           "tour_rank": 66
         },
         {
+          "slug": "ben-holding",
+          "name": "Ben Holding",
+          "dgpt_rank": 167,
+          "manufacturer": "Unknown",
+          "dgpt_points": 36.88,
+          "dgpt_points_gain": 0.0,
+          "tour_weighted_points": 321.7,
+          "wins": 0,
+          "podiums": 2,
+          "top10": 2,
+          "tour_starts": 19,
+          "by_level": {
+            "major": {
+              "starts": 2,
+              "wins": 0,
+              "podiums": 1,
+              "top10": 1,
+              "points": 232.0
+            },
+            "elite": {
+              "starts": 7,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 52.5
+            },
+            "a_tier": {
+              "starts": 10,
+              "wins": 0,
+              "podiums": 1,
+              "top10": 1,
+              "points": 37.2
+            }
+          },
+          "recent_results": [
+            {
+              "event_key": "15th-annual-chain-hawk-open",
+              "event": "15th Annual Chain Hawk Open",
+              "month": "Dec",
+              "place": 15,
+              "level": "a_tier",
+              "weighted_points": 2.8
+            },
+            {
+              "event_key": "2026-charleston-classic-supported-by-innova",
+              "event": "2026 Charleston Classic Supported by Innova",
+              "month": "Nov",
+              "place": 3,
+              "level": "a_tier",
+              "weighted_points": 19.2
+            },
+            {
+              "event_key": "jomezpro-series-finale-cactus-rock",
+              "event": "JomezPro Series Finale - Cactus Rock",
+              "month": "Nov",
+              "place": 13,
+              "level": "a_tier",
+              "weighted_points": 2.8
+            },
+            {
+              "event_key": "hub-city-halloween-open-presented-by-great-cours",
+              "event": "Hub City Halloween Open presented by Great Courses of South ",
+              "month": "Oct",
+              "place": 14,
+              "level": "a_tier",
+              "weighted_points": 2.8
+            },
+            {
+              "event_key": "eurotour-silesia-open-2026-presented-by-latitude",
+              "event": "EuroTour - Silesia Open 2026 presented by Latitude64",
+              "month": "Sep",
+              "place": 22,
+              "level": "a_tier",
+              "weighted_points": 2.8
+            }
+          ],
+          "tour_rank": 67
+        },
+        {
           "slug": "paul-mcbeth",
           "name": "Paul McBeth",
           "dgpt_rank": 49,
@@ -5338,7 +5417,7 @@
               "weighted_points": 20.0
             }
           ],
-          "tour_rank": 67
+          "tour_rank": 68
         },
         {
           "slug": "anthony-anselmo",
@@ -5415,85 +5494,6 @@
               "place": 59,
               "level": "elite",
               "weighted_points": 7.5
-            }
-          ],
-          "tour_rank": 68
-        },
-        {
-          "slug": "ben-holding",
-          "name": "Ben Holding",
-          "dgpt_rank": 167,
-          "manufacturer": "Unknown",
-          "dgpt_points": 36.88,
-          "dgpt_points_gain": 0.0,
-          "tour_weighted_points": 318.9,
-          "wins": 0,
-          "podiums": 2,
-          "top10": 2,
-          "tour_starts": 18,
-          "by_level": {
-            "major": {
-              "starts": 2,
-              "wins": 0,
-              "podiums": 1,
-              "top10": 1,
-              "points": 232.0
-            },
-            "elite": {
-              "starts": 7,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 52.5
-            },
-            "a_tier": {
-              "starts": 9,
-              "wins": 0,
-              "podiums": 1,
-              "top10": 1,
-              "points": 34.4
-            }
-          },
-          "recent_results": [
-            {
-              "event_key": "2026-charleston-classic-supported-by-innova",
-              "event": "2026 Charleston Classic Supported by Innova",
-              "month": "Nov",
-              "place": 3,
-              "level": "a_tier",
-              "weighted_points": 19.2
-            },
-            {
-              "event_key": "jomezpro-series-finale-cactus-rock",
-              "event": "JomezPro Series Finale - Cactus Rock",
-              "month": "Nov",
-              "place": 13,
-              "level": "a_tier",
-              "weighted_points": 2.8
-            },
-            {
-              "event_key": "hub-city-halloween-open-presented-by-great-cours",
-              "event": "Hub City Halloween Open presented by Great Courses of South ",
-              "month": "Oct",
-              "place": 14,
-              "level": "a_tier",
-              "weighted_points": 2.8
-            },
-            {
-              "event_key": "eurotour-silesia-open-2026-presented-by-latitude",
-              "event": "EuroTour - Silesia Open 2026 presented by Latitude64",
-              "month": "Sep",
-              "place": 22,
-              "level": "a_tier",
-              "weighted_points": 2.8
-            },
-            {
-              "event_key": "eurotour-moravian-open-2026",
-              "event": "EuroTour - Moravian Open 2026",
-              "month": "Sep",
-              "place": 15,
-              "level": "a_tier",
-              "weighted_points": 2.8
             }
           ],
           "tour_rank": 69
@@ -9449,6 +9449,85 @@
           "tour_rank": 119
         },
         {
+          "slug": "woods-mccue",
+          "name": "Woods McCue",
+          "dgpt_rank": 385,
+          "manufacturer": "Unknown",
+          "dgpt_points": 4.0,
+          "dgpt_points_gain": 0.0,
+          "tour_weighted_points": 153.3,
+          "wins": 0,
+          "podiums": 0,
+          "top10": 1,
+          "tour_starts": 6,
+          "by_level": {
+            "major": {
+              "starts": 1,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 1,
+              "points": 140.0
+            },
+            "elite": {
+              "starts": 1,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 7.5
+            },
+            "a_tier": {
+              "starts": 4,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 5.8
+            }
+          },
+          "recent_results": [
+            {
+              "event_key": "15th-annual-chain-hawk-open",
+              "event": "15th Annual Chain Hawk Open",
+              "month": "Dec",
+              "place": 41,
+              "level": "a_tier",
+              "weighted_points": 1.0
+            },
+            {
+              "event_key": "jomezpro-series-finale-cactus-rock",
+              "event": "JomezPro Series Finale - Cactus Rock",
+              "month": "Nov",
+              "place": 23,
+              "level": "a_tier",
+              "weighted_points": 2.8
+            },
+            {
+              "event_key": "2026-pdga-junior-disc-golf-world-championships-p",
+              "event": "2026 PDGA Junior Disc Golf World Championships presented by ",
+              "month": "Jul",
+              "place": 5,
+              "level": "major",
+              "weighted_points": 140.0
+            },
+            {
+              "event_key": "33rd-annual-city-of-mobile-championships-present",
+              "event": "33rd Annual City of Mobile Championships Presented by Sarala",
+              "month": "Mar",
+              "place": 29,
+              "level": "a_tier",
+              "weighted_points": 1.0
+            },
+            {
+              "event_key": "mvp-big-easy-open-presented-by-flight-factory",
+              "event": "MVP Big Easy Open presented by Flight Factory",
+              "month": "Mar",
+              "place": 92,
+              "level": "elite",
+              "weighted_points": 7.5
+            }
+          ],
+          "tour_rank": 120
+        },
+        {
           "slug": "martin-hendel",
           "name": "Martin Hendel",
           "dgpt_rank": 493,
@@ -9523,85 +9602,6 @@
               "place": 3,
               "level": "a_tier",
               "weighted_points": 19.2
-            }
-          ],
-          "tour_rank": 120
-        },
-        {
-          "slug": "woods-mccue",
-          "name": "Woods McCue",
-          "dgpt_rank": 385,
-          "manufacturer": "Unknown",
-          "dgpt_points": 4.0,
-          "dgpt_points_gain": 0.0,
-          "tour_weighted_points": 152.3,
-          "wins": 0,
-          "podiums": 0,
-          "top10": 1,
-          "tour_starts": 5,
-          "by_level": {
-            "major": {
-              "starts": 1,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 1,
-              "points": 140.0
-            },
-            "elite": {
-              "starts": 1,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 7.5
-            },
-            "a_tier": {
-              "starts": 3,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 4.8
-            }
-          },
-          "recent_results": [
-            {
-              "event_key": "jomezpro-series-finale-cactus-rock",
-              "event": "JomezPro Series Finale - Cactus Rock",
-              "month": "Nov",
-              "place": 23,
-              "level": "a_tier",
-              "weighted_points": 2.8
-            },
-            {
-              "event_key": "2026-pdga-junior-disc-golf-world-championships-p",
-              "event": "2026 PDGA Junior Disc Golf World Championships presented by ",
-              "month": "Jul",
-              "place": 5,
-              "level": "major",
-              "weighted_points": 140.0
-            },
-            {
-              "event_key": "33rd-annual-city-of-mobile-championships-present",
-              "event": "33rd Annual City of Mobile Championships Presented by Sarala",
-              "month": "Mar",
-              "place": 29,
-              "level": "a_tier",
-              "weighted_points": 1.0
-            },
-            {
-              "event_key": "mvp-big-easy-open-presented-by-flight-factory",
-              "event": "MVP Big Easy Open presented by Flight Factory",
-              "month": "Mar",
-              "place": 92,
-              "level": "elite",
-              "weighted_points": 7.5
-            },
-            {
-              "event_key": "21st-open-at-tallahassee-sponsored-by-visit-tall",
-              "event": "21st Open at Tallahassee Sponsored by Visit Tallahassee/Dyna",
-              "month": "Feb",
-              "place": 29,
-              "level": "a_tier",
-              "weighted_points": 1.0
             }
           ],
           "tour_rank": 121
@@ -25918,6 +25918,69 @@
           "tour_rank": 338
         },
         {
+          "slug": "gavin-rathbun",
+          "name": "Gavin Rathbun",
+          "dgpt_rank": 244,
+          "manufacturer": "Prodigy",
+          "dgpt_points": 14.0,
+          "dgpt_points_gain": 0.0,
+          "tour_weighted_points": 15.5,
+          "wins": 0,
+          "podiums": 0,
+          "top10": 1,
+          "tour_starts": 3,
+          "by_level": {
+            "major": {
+              "starts": 0,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 0.0
+            },
+            "elite": {
+              "starts": 1,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 7.5
+            },
+            "a_tier": {
+              "starts": 2,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 1,
+              "points": 8.0
+            }
+          },
+          "recent_results": [
+            {
+              "event_key": "15th-annual-chain-hawk-open",
+              "event": "15th Annual Chain Hawk Open",
+              "month": "Dec",
+              "place": 39,
+              "level": "a_tier",
+              "weighted_points": 1.0
+            },
+            {
+              "event_key": "discraft-s-supreme-flight-open-presented-by-flor",
+              "event": "Discraft\u2019s Supreme Flight Open Presented by Florida\u2019s",
+              "month": "Feb",
+              "place": 57,
+              "level": "elite",
+              "weighted_points": 7.5
+            },
+            {
+              "event_key": "team-figgins-open-6-0-powered-by-dynamic-discs",
+              "event": "Team Figgins Open 6.0 powered by Dynamic Discs",
+              "month": "Jan",
+              "place": 6,
+              "level": "a_tier",
+              "weighted_points": 7.0
+            }
+          ],
+          "tour_rank": 339
+        },
+        {
           "slug": "ian-fredrickson",
           "name": "Ian Fredrickson",
           "dgpt_rank": 312,
@@ -25978,7 +26041,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 339
+          "tour_rank": 340
         },
         {
           "slug": "rasmus-tuominen",
@@ -26041,7 +26104,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 340
+          "tour_rank": 341
         },
         {
           "slug": "ryan-begley",
@@ -26120,7 +26183,7 @@
               "weighted_points": 2.8
             }
           ],
-          "tour_rank": 341
+          "tour_rank": 342
         },
         {
           "slug": "charles-peake-267928",
@@ -26175,7 +26238,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 342
+          "tour_rank": 343
         },
         {
           "slug": "guy-melms",
@@ -26230,7 +26293,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 343
+          "tour_rank": 344
         },
         {
           "slug": "rienk-kan",
@@ -26285,7 +26348,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 344
+          "tour_rank": 345
         },
         {
           "slug": "emile-barbe",
@@ -26340,7 +26403,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 345
+          "tour_rank": 346
         },
         {
           "slug": "martin-evans",
@@ -26395,7 +26458,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 346
+          "tour_rank": 347
         },
         {
           "slug": "cody-kirkland",
@@ -26450,7 +26513,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 347
+          "tour_rank": 348
         },
         {
           "slug": "matthew-lopez",
@@ -26505,7 +26568,7 @@
               "weighted_points": 7.5
             }
           ],
-          "tour_rank": 348
+          "tour_rank": 349
         },
         {
           "slug": "markus-saarepuu",
@@ -26560,7 +26623,7 @@
               "weighted_points": 12.0
             }
           ],
-          "tour_rank": 349
+          "tour_rank": 350
         },
         {
           "slug": "jacky-chen",
@@ -26615,7 +26678,7 @@
               "weighted_points": 12.0
             }
           ],
-          "tour_rank": 350
+          "tour_rank": 351
         },
         {
           "slug": "tee-vetne",
@@ -26670,7 +26733,7 @@
               "weighted_points": 12.0
             }
           ],
-          "tour_rank": 351
+          "tour_rank": 352
         },
         {
           "slug": "tuomas-hyytiinen",
@@ -26723,61 +26786,6 @@
               "place": 155,
               "level": "major",
               "weighted_points": 12.0
-            }
-          ],
-          "tour_rank": 352
-        },
-        {
-          "slug": "gavin-rathbun",
-          "name": "Gavin Rathbun",
-          "dgpt_rank": 244,
-          "manufacturer": "Prodigy",
-          "dgpt_points": 14.0,
-          "dgpt_points_gain": 0.0,
-          "tour_weighted_points": 14.5,
-          "wins": 0,
-          "podiums": 0,
-          "top10": 1,
-          "tour_starts": 2,
-          "by_level": {
-            "major": {
-              "starts": 0,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 0.0
-            },
-            "elite": {
-              "starts": 1,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 7.5
-            },
-            "a_tier": {
-              "starts": 1,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 1,
-              "points": 7.0
-            }
-          },
-          "recent_results": [
-            {
-              "event_key": "discraft-s-supreme-flight-open-presented-by-flor",
-              "event": "Discraft\u2019s Supreme Flight Open Presented by Florida\u2019s",
-              "month": "Feb",
-              "place": 57,
-              "level": "elite",
-              "weighted_points": 7.5
-            },
-            {
-              "event_key": "team-figgins-open-6-0-powered-by-dynamic-discs",
-              "event": "Team Figgins Open 6.0 powered by Dynamic Discs",
-              "month": "Jan",
-              "place": 6,
-              "level": "a_tier",
-              "weighted_points": 7.0
             }
           ],
           "tour_rank": 353
@@ -31068,7 +31076,7 @@
           "month": "Dec",
           "level": "a_tier",
           "multiplier": 0.35,
-          "entries": 10,
+          "entries": 14,
           "winner": {
             "slug": "chandler-kramer",
             "name": "Chandler Kramer",
@@ -42179,7 +42187,7 @@
             "month": "Dec",
             "level": "a_tier",
             "multiplier": 0.35,
-            "entries": 10,
+            "entries": 14,
             "winner": {
               "slug": "chandler-kramer",
               "name": "Chandler Kramer",
@@ -44304,6 +44312,85 @@
           "tour_rank": 25
         },
         {
+          "slug": "sarah-hokom",
+          "name": "Sarah Hokom",
+          "dgpt_rank": 57,
+          "manufacturer": "MVP",
+          "dgpt_points": 229.0,
+          "dgpt_points_gain": 0.0,
+          "tour_weighted_points": 604.9,
+          "wins": 1,
+          "podiums": 7,
+          "top10": 11,
+          "tour_starts": 18,
+          "by_level": {
+            "major": {
+              "starts": 2,
+              "wins": 0,
+              "podiums": 1,
+              "top10": 1,
+              "points": 312.0
+            },
+            "elite": {
+              "starts": 5,
+              "wins": 0,
+              "podiums": 0,
+              "top10": 0,
+              "points": 87.5
+            },
+            "a_tier": {
+              "starts": 11,
+              "wins": 1,
+              "podiums": 6,
+              "top10": 10,
+              "points": 205.4
+            }
+          },
+          "recent_results": [
+            {
+              "event_key": "15th-annual-chain-hawk-open",
+              "event": "15th Annual Chain Hawk Open",
+              "month": "Dec",
+              "place": 3,
+              "level": "a_tier",
+              "weighted_points": 19.2
+            },
+            {
+              "event_key": "2026-charleston-classic-supported-by-innova",
+              "event": "2026 Charleston Classic Supported by Innova",
+              "month": "Nov",
+              "place": 2,
+              "level": "a_tier",
+              "weighted_points": 26.2
+            },
+            {
+              "event_key": "2026-innova-discs-myrtle-beach-open",
+              "event": "2026 Innova Discs Myrtle Beach Open",
+              "month": "Nov",
+              "place": 2,
+              "level": "a_tier",
+              "weighted_points": 26.2
+            },
+            {
+              "event_key": "hub-city-halloween-open-presented-by-great-cours",
+              "event": "Hub City Halloween Open presented by Great Courses of South ",
+              "month": "Oct",
+              "place": 5,
+              "level": "a_tier",
+              "weighted_points": 12.2
+            },
+            {
+              "event_key": "phoenix-griffin-games-presents-the-2026-syracuse",
+              "event": "Phoenix & Griffin Games presents the 2026 Syracuse Open spon",
+              "month": "Sep",
+              "place": 2,
+              "level": "a_tier",
+              "weighted_points": 26.2
+            }
+          ],
+          "tour_rank": 26
+        },
+        {
           "slug": "annikenkristiansen-steen",
           "name": "Anniken Kristiansen Steen",
           "dgpt_rank": 23,
@@ -44378,85 +44465,6 @@
               "place": 1,
               "level": "a_tier",
               "weighted_points": 35.0
-            }
-          ],
-          "tour_rank": 26
-        },
-        {
-          "slug": "sarah-hokom",
-          "name": "Sarah Hokom",
-          "dgpt_rank": 57,
-          "manufacturer": "MVP",
-          "dgpt_points": 229.0,
-          "dgpt_points_gain": 0.0,
-          "tour_weighted_points": 585.7,
-          "wins": 1,
-          "podiums": 6,
-          "top10": 10,
-          "tour_starts": 17,
-          "by_level": {
-            "major": {
-              "starts": 2,
-              "wins": 0,
-              "podiums": 1,
-              "top10": 1,
-              "points": 312.0
-            },
-            "elite": {
-              "starts": 5,
-              "wins": 0,
-              "podiums": 0,
-              "top10": 0,
-              "points": 87.5
-            },
-            "a_tier": {
-              "starts": 10,
-              "wins": 1,
-              "podiums": 5,
-              "top10": 9,
-              "points": 186.2
-            }
-          },
-          "recent_results": [
-            {
-              "event_key": "2026-charleston-classic-supported-by-innova",
-              "event": "2026 Charleston Classic Supported by Innova",
-              "month": "Nov",
-              "place": 2,
-              "level": "a_tier",
-              "weighted_points": 26.2
-            },
-            {
-              "event_key": "2026-innova-discs-myrtle-beach-open",
-              "event": "2026 Innova Discs Myrtle Beach Open",
-              "month": "Nov",
-              "place": 2,
-              "level": "a_tier",
-              "weighted_points": 26.2
-            },
-            {
-              "event_key": "hub-city-halloween-open-presented-by-great-cours",
-              "event": "Hub City Halloween Open presented by Great Courses of South ",
-              "month": "Oct",
-              "place": 5,
-              "level": "a_tier",
-              "weighted_points": 12.2
-            },
-            {
-              "event_key": "phoenix-griffin-games-presents-the-2026-syracuse",
-              "event": "Phoenix & Griffin Games presents the 2026 Syracuse Open spon",
-              "month": "Sep",
-              "place": 2,
-              "level": "a_tier",
-              "weighted_points": 26.2
-            },
-            {
-              "event_key": "2026-pdga-masters-disc-golf-world-championships",
-              "event": "2026 PDGA Masters Disc Golf World Championships",
-              "month": "Sep",
-              "place": 2,
-              "level": "major",
-              "weighted_points": 300.0
             }
           ],
           "tour_rank": 27
@@ -52716,7 +52724,7 @@
           "month": "Dec",
           "level": "a_tier",
           "multiplier": 0.35,
-          "entries": 6,
+          "entries": 7,
           "winner": {
             "slug": "jessica-gurthie",
             "name": "Jessica Gurthie",
@@ -52740,6 +52748,13 @@
               "weighted_points": 26.2
             },
             {
+              "slug": "sarah-hokom",
+              "name": "Sarah Hokom",
+              "manufacturer": "MVP",
+              "place": 3,
+              "weighted_points": 19.2
+            },
+            {
               "slug": "ann-deputy",
               "name": "Ann Deputy",
               "manufacturer": "Unknown",
@@ -52752,13 +52767,6 @@
               "manufacturer": "DGA",
               "place": 5,
               "weighted_points": 12.2
-            },
-            {
-              "slug": "morgan-lynds",
-              "name": "Morgan Lynds",
-              "manufacturer": "Discraft",
-              "place": 6,
-              "weighted_points": 7.0
             }
           ]
         },
@@ -59637,7 +59645,7 @@
             "month": "Dec",
             "level": "a_tier",
             "multiplier": 0.35,
-            "entries": 6,
+            "entries": 7,
             "winner": {
               "slug": "jessica-gurthie",
               "name": "Jessica Gurthie",
@@ -59661,6 +59669,13 @@
                 "weighted_points": 26.2
               },
               {
+                "slug": "sarah-hokom",
+                "name": "Sarah Hokom",
+                "manufacturer": "MVP",
+                "place": 3,
+                "weighted_points": 19.2
+              },
+              {
                 "slug": "ann-deputy",
                 "name": "Ann Deputy",
                 "manufacturer": "Unknown",
@@ -59673,13 +59688,6 @@
                 "manufacturer": "DGA",
                 "place": 5,
                 "weighted_points": 12.2
-              },
-              {
-                "slug": "morgan-lynds",
-                "name": "Morgan Lynds",
-                "manufacturer": "Discraft",
-                "place": 6,
-                "weighted_points": 7.0
               }
             ]
           },
