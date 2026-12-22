@@ -64442,6 +64442,14 @@
   ],
   "owen-mccall": [
     {
+      "event": "Craven Chains Classic 2026 Driven by Innova",
+      "event_key": "craven-chains-classic-2026-driven-by-innova",
+      "month": "Dec",
+      "place": 2,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "2026 Charleston Classic Supported by Innova",
       "event_key": "2026-charleston-classic-supported-by-innova",
       "month": "Nov",
@@ -70068,6 +70076,22 @@
     }
   ],
   "sam-dicarlo": [
+    {
+      "event": "The 2026 Sprinkle Valley Invitational (HOTT Finals) presented by",
+      "event_key": "the-2026-sprinkle-valley-invitational-hott-final",
+      "month": "Dec",
+      "place": 5,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "Challenger VII Memorial Open",
+      "event_key": "challenger-vii-memorial-open",
+      "month": "Dec",
+      "place": 4,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "Harvey Penick Fall Classic",
       "event_key": "harvey-penick-fall-classic",
