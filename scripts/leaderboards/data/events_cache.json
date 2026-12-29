@@ -467,6 +467,14 @@
   ],
   "abrahan-bahena": [
     {
+      "event": "2026 BigFoot Finale - Chupacabra Cup - Powered by Prodigy Disc",
+      "event_key": "2026-bigfoot-finale-chupacabra-cup-powered-by-pr",
+      "month": "Dec",
+      "place": 3,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "Lake Claiborne Championships",
       "event_key": "lake-claiborne-championships",
       "month": "Nov",
@@ -2905,6 +2913,14 @@
     }
   ],
   "alex-berg": [
+    {
+      "event": "Player Two Presents: The 2nd Annual Southern Nevada Open Supporte",
+      "event_key": "player-two-presents-the-2nd-annual-southern-neva",
+      "month": "Dec",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "Las Vegas Challenge presented by Innova",
       "event_key": "las-vegas-challenge-presented-by-innova",
@@ -6503,6 +6519,14 @@
   ],
   "anthony-barela": [
     {
+      "event": "THE BIG ARM CHALLENGE",
+      "event_key": "the-big-arm-challenge",
+      "month": "Dec",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "The EoS Fitness Fall Classic",
       "event_key": "the-eos-fitness-fall-classic",
       "month": "Nov",
@@ -7269,6 +7293,14 @@
   "arttu-kurlin": [],
   "arttu-rossi": [],
   "arvid-hansson": [
+    {
+      "event": "Heatland Winter Tour #3 - Karlskoga",
+      "event_key": "heatland-winter-tour-3-karlskoga",
+      "month": "Dec",
+      "place": 2,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "DgEvents Vinterevent #1 - Larv",
       "event_key": "dgevents-vinterevent-1-larv",
@@ -8982,6 +9014,14 @@
       "month": "Oct",
       "place": 1,
       "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "620 Disc Dyes Sunday Sanctioned League 2026 Fall (Flex Start)",
+      "event_key": "620-disc-dyes-sunday-sanctioned-league-2026-fall",
+      "month": "Oct",
+      "place": 9,
+      "tier": "L",
       "tour": ""
     },
     {
@@ -11313,6 +11353,14 @@
   ],
   "bryson-little": [
     {
+      "event": "Arctic Rose Rumble",
+      "event_key": "arctic-rose-rumble",
+      "month": "Dec",
+      "place": 10,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "All Day Disc Golf Presents the Riverbend Ride",
       "event_key": "all-day-disc-golf-presents-the-riverbend-ride",
       "month": "Nov",
@@ -11815,6 +11863,14 @@
   ],
   "caleb-bruce": [
     {
+      "event": "Safari Smiles Winter Classic",
+      "event_key": "safari-smiles-winter-classic",
+      "month": "Dec",
+      "place": 3,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "The Open at the Lodge",
       "event_key": "the-open-at-the-lodge",
       "month": "Oct",
@@ -11936,6 +11992,14 @@
     }
   ],
   "caleb-joiner": [
+    {
+      "event": "Arctic Rose Rumble",
+      "event_key": "arctic-rose-rumble",
+      "month": "Dec",
+      "place": 8,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "GTO 6 - Powered by INNOVA",
       "event_key": "gto-6-powered-by-innova",
@@ -12942,6 +13006,38 @@
     }
   ],
   "cam-rico": [
+    {
+      "event": "2026 Huntington Beach Christmas Classic Supported by Innova",
+      "event_key": "2026-huntington-beach-christmas-classic-supporte",
+      "month": "Dec",
+      "place": 2,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Christmas Open",
+      "event_key": "christmas-open",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "2026 California Disc Golf Series Invitational Championship - Spon",
+      "event_key": "2026-california-disc-golf-series-invitational-ch",
+      "month": "Dec",
+      "place": 5,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "SoCal Team Disc Golf Invitational 2026 Driven by Innova Champion",
+      "event_key": "socal-team-disc-golf-invitational-2026-driven-by",
+      "month": "Dec",
+      "place": 1,
+      "tier": "XC",
+      "tour": ""
+    },
     {
       "event": "2026 SoCal Championships Presented by Innova & Legacy - Pros",
       "event_key": "2026-socal-championships-presented-by-innova-leg",
@@ -15606,6 +15702,14 @@
   ],
   "chase-farler": [
     {
+      "event": "Blue Monster Hybrid, powered by Throwmore DG Store",
+      "event_key": "blue-monster-hybrid-powered-by-throwmore-dg-stor",
+      "month": "Dec",
+      "place": 4,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "2026 Heave in the Hollow Sponsored by Dynamic Discs",
       "event_key": "2026-heave-in-the-hollow-sponsored-by-dynamic-di",
       "month": "Nov",
@@ -15670,18 +15774,18 @@
       "tour": ""
     },
     {
-      "event": "2026 TN States Tee Time Toss - Kiwanis",
-      "event_key": "2026-tn-states-tee-time-toss-kiwanis",
-      "month": "Jun",
-      "place": 1,
-      "tier": "C",
-      "tour": ""
-    },
-    {
       "event": "Show & Throw at Cherokee Park By RDG",
       "event_key": "show-throw-at-cherokee-park-by-rdg",
       "month": "Jun",
       "place": 10,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "2026 TN States Tee Time Toss - Kiwanis",
+      "event_key": "2026-tn-states-tee-time-toss-kiwanis",
+      "month": "Jun",
+      "place": 1,
       "tier": "C",
       "tour": ""
     },
@@ -17579,6 +17683,14 @@
   ],
   "colton-lawless": [
     {
+      "event": "The 2026 Sprinkle Valley Invitational (HOTT Finals) presented by",
+      "event_key": "the-2026-sprinkle-valley-invitational-hott-final",
+      "month": "Dec",
+      "place": 2,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "2nd Annual Rogers Railway Open Presented by Meridian and Armory D",
       "event_key": "2nd-annual-rogers-railway-open-presented-by-meri",
       "month": "Dec",
@@ -17871,6 +17983,22 @@
     }
   ],
   "corbin-milchesky": [
+    {
+      "event": "2026 BigFoot Finale - Chupacabra Cup - Powered by Prodigy Disc",
+      "event_key": "2026-bigfoot-finale-chupacabra-cup-powered-by-pr",
+      "month": "Dec",
+      "place": 2,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "Blue Flame 47 Open",
+      "event_key": "blue-flame-47-open",
+      "month": "Dec",
+      "place": 3,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "Turkey Hangover",
       "event_key": "turkey-hangover",
@@ -19633,6 +19761,22 @@
   ],
   "danny-beck": [
     {
+      "event": "Desert Oasis IV presented by Innova",
+      "event_key": "desert-oasis-iv-presented-by-innova",
+      "month": "Dec",
+      "place": 15,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "THE BIG ARM CHALLENGE",
+      "event_key": "the-big-arm-challenge",
+      "month": "Dec",
+      "place": 10,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "The EoS Fitness Fall Classic",
       "event_key": "the-eos-fitness-fall-classic",
       "month": "Nov",
@@ -19940,6 +20084,14 @@
     }
   ],
   "david-hurley": [
+    {
+      "event": "Nor Cal Chainbang Championship - Powered by Innova",
+      "event_key": "nor-cal-chainbang-championship-powered-by-innova",
+      "month": "Dec",
+      "place": 3,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "Las Vegas Challenge presented by Innova",
       "event_key": "las-vegas-challenge-presented-by-innova",
@@ -20616,6 +20768,14 @@
   ],
   "destyne-martinez": [],
   "dillon-spellman": [
+    {
+      "event": "Pitch at the Puddle",
+      "event_key": "pitch-at-the-puddle",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "Maverick DG: Maverick Disc Golf Championship sponsored by Innova",
       "event_key": "maverick-dg-maverick-disc-golf-championship-spon",
@@ -28906,6 +29066,14 @@
   ],
   "fredy-meza": [
     {
+      "event": "Lone Star Disc Presents Britney's Last Flex",
+      "event_key": "lone-star-disc-presents-britney-s-last-flex",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "Lone Star Disc Presents Panorama 11/13 (Flex Start)",
       "event_key": "lone-star-disc-presents-panorama-11-13-flex-star",
       "month": "Nov",
@@ -30414,6 +30582,38 @@
   ],
   "gavin-bos": [
     {
+      "event": "2026 Huntington Beach Christmas Classic Supported by Innova",
+      "event_key": "2026-huntington-beach-christmas-classic-supporte",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Christmas Open",
+      "event_key": "christmas-open",
+      "month": "Dec",
+      "place": 5,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Morley Field Course Championships - Pro Divisions",
+      "event_key": "morley-field-course-championships-pro-divisions",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "SoCal Team Disc Golf Invitational 2026 Driven by Innova Champion",
+      "event_key": "socal-team-disc-golf-invitational-2026-driven-by",
+      "month": "Dec",
+      "place": 5,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
       "event": "2026 SoCal Championships Presented by Innova & Legacy - Pros",
       "event_key": "2026-socal-championships-presented-by-innova-leg",
       "month": "Nov",
@@ -30853,6 +31053,14 @@
     }
   ],
   "george-beno": [
+    {
+      "event": "Last Chance for Points (Low Entry Fee)",
+      "event_key": "last-chance-for-points-low-entry-fee",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "3 Birdies in a Row",
       "event_key": "3-birdies-in-a-row",
@@ -31435,6 +31643,14 @@
   ],
   "gry-nagel-279466": [],
   "gt-hancock": [
+    {
+      "event": "2026 BigFoot Finale - Chupacabra Cup - Powered by Prodigy Disc",
+      "event_key": "2026-bigfoot-finale-chupacabra-cup-powered-by-pr",
+      "month": "Dec",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "Smoking Chains Open",
       "event_key": "smoking-chains-open",
@@ -32934,6 +33150,14 @@
   "hayden-carroll": [],
   "hayden-frederiksen": [
     {
+      "event": "Palmer's Flex @Turner!! With DFW Disc Golf doing payout!",
+      "event_key": "palmer-s-flex-turner-with-dfw-disc-golf-doing-pa",
+      "month": "Dec",
+      "place": 2,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "Dynamic Discs Presents the Hyzer Olympics - 2026 Dirty Dozen Tour",
       "event_key": "dynamic-discs-presents-the-hyzer-olympics-2026-d",
       "month": "Nov",
@@ -33585,6 +33809,30 @@
   ],
   "henrik-punkari": [],
   "henry-bente": [
+    {
+      "event": "6th Annual FOX TROT \"JAM-CAL FAREWELL\" by ONESTAR",
+      "event_key": "6th-annual-fox-trot-jam-cal-farewell-by-onestar",
+      "month": "Dec",
+      "place": 2,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "The 2026 Sprinkle Valley Invitational (HOTT Finals) presented by",
+      "event_key": "the-2026-sprinkle-valley-invitational-hott-final",
+      "month": "Dec",
+      "place": 20,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "2nd Annual Rogers Railway Open Presented by Meridian and Armory D",
+      "event_key": "2nd-annual-rogers-railway-open-presented-by-meri",
+      "month": "Dec",
+      "place": 10,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "Meridian Lions challenge II",
       "event_key": "meridian-lions-challenge-ii",
@@ -36645,6 +36893,14 @@
   ],
   "jacob-blair": [
     {
+      "event": "Boulder Creek Re-Run",
+      "event_key": "boulder-creek-re-run",
+      "month": "Dec",
+      "place": 2,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "16th Annual Jelly Jam Presented by Infinite Discs",
       "event_key": "16th-annual-jelly-jam-presented-by-infinite-disc",
       "month": "Nov",
@@ -38884,6 +39140,14 @@
   ],
   "jamison-monroe": [
     {
+      "event": "Big Creek Flex Start Sunday",
+      "event_key": "big-creek-flex-start-sunday",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "21st Annual Lake Superior Open",
       "event_key": "21st-annual-lake-superior-open",
       "month": "Oct",
@@ -39261,6 +39525,14 @@
   ],
   "jason-lawson": [
     {
+      "event": "COWS #2 \u2013 COCC \u2013 Supported by Innova",
+      "event_key": "cows-2-cocc-supported-by-innova",
+      "month": "Dec",
+      "place": 5,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "The ORDGC at The EDGE presented by Resistance Discs",
       "event_key": "the-ordgc-at-the-edge-presented-by-resistance-di",
       "month": "Oct",
@@ -39399,6 +39671,14 @@
     }
   ],
   "jason-sosnowski": [
+    {
+      "event": "Grizzly Oaks Flex at OU",
+      "event_key": "grizzly-oaks-flex-at-ou",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "'Round the Outside (Flex Start)",
       "event_key": "round-the-outside-flex-start",
@@ -39758,6 +40038,22 @@
     }
   ],
   "jennifer-allen": [
+    {
+      "event": "Desert Oasis IV presented by Innova",
+      "event_key": "desert-oasis-iv-presented-by-innova",
+      "month": "Dec",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "THE BIG ARM CHALLENGE",
+      "event_key": "the-big-arm-challenge",
+      "month": "Dec",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "Las Vegas Challenge presented by Innova",
       "event_key": "las-vegas-challenge-presented-by-innova",
@@ -40490,6 +40786,14 @@
     }
   ],
   "jeremiah-kraus": [
+    {
+      "event": "Crossover Fall Fling - Millikin 2026",
+      "event_key": "crossover-fall-fling-millikin-2026",
+      "month": "Dec",
+      "place": 6,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "Crossover Fall Fling - An Idlewild Thanksgiving 2026",
       "event_key": "crossover-fall-fling-an-idlewild-thanksgiving-20",
@@ -42011,6 +42315,30 @@
   ],
   "joe-carey": [
     {
+      "event": "One-Round Showdown at Haikey",
+      "event_key": "one-round-showdown-at-haikey",
+      "month": "Dec",
+      "place": 4,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Valhalla Open",
+      "event_key": "valhalla-open",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Blue Flame 47 Open",
+      "event_key": "blue-flame-47-open",
+      "month": "Dec",
+      "place": 8,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "2026 Oklahoma Open",
       "event_key": "2026-oklahoma-open",
       "month": "Oct",
@@ -42048,6 +42376,14 @@
       "month": "Sep",
       "place": 9,
       "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "Coral Fall Classic sponsored by Coral Swimming Pool Supply Co/pow",
+      "event_key": "coral-fall-classic-sponsored-by-coral-swimming-p",
+      "month": "Sep",
+      "place": 8,
+      "tier": "A",
       "tour": ""
     },
     {
@@ -42569,6 +42905,22 @@
     }
   ],
   "john-armmonsterryaniii": [
+    {
+      "event": "SoCal Disc Golf Club's Year End Fun Round and Awards Banquet, sup",
+      "event_key": "socal-disc-golf-club-s-year-end-fun-round-and-aw",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "SoCal Team Disc Golf Invitational 2026 Driven by Innova Champion",
+      "event_key": "socal-team-disc-golf-invitational-2026-driven-by",
+      "month": "Dec",
+      "place": 1,
+      "tier": "XC",
+      "tour": ""
+    },
     {
       "event": "Billy Goat ~ Fallen Disc Golfers Memorial Presented by Innova Cha",
       "event_key": "billy-goat-fallen-disc-golfers-memorial-presente",
@@ -44197,6 +44549,14 @@
   "joshua-laronge": [],
   "joshua-miller": [
     {
+      "event": "Traveling Chains PR and Go Throw Presents Playa Lucia Open '26 po",
+      "event_key": "traveling-chains-pr-and-go-throw-presents-playa-",
+      "month": "Dec",
+      "place": 23,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "1 Round Shotgun at John E Hejl - Armory Disc Golf",
       "event_key": "1-round-shotgun-at-john-e-hejl-armory-disc-golf",
       "month": "Nov",
@@ -45771,6 +46131,22 @@
   ],
   "karissa-dedmon": [
     {
+      "event": "2026 Huntington Beach Christmas Classic Supported by Innova",
+      "event_key": "2026-huntington-beach-christmas-classic-supporte",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "2026 California Disc Golf Series Invitational Championship - Spon",
+      "event_key": "2026-california-disc-golf-series-invitational-ch",
+      "month": "Dec",
+      "place": 2,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "Throwvember 2026 (CDGS event #13 - Presented by Innova)",
       "event_key": "throwvember-2026-cdgs-event-13-presented-by-inno",
       "month": "Nov",
@@ -45843,18 +46219,18 @@
       "tour": ""
     },
     {
-      "event": "Jo Cahow Hummingbird Team Challenge (CEP Charity - Not Rated)",
-      "event_key": "jo-cahow-hummingbird-team-challenge-cep-charity-",
-      "month": "Apr",
-      "place": 9,
-      "tier": "XC",
-      "tour": ""
-    },
-    {
       "event": "Jo Cahow Hummingbird Doubles (CEP Charity - Not Rated)",
       "event_key": "jo-cahow-hummingbird-doubles-cep-charity-not-rat",
       "month": "Apr",
       "place": 5,
+      "tier": "XC",
+      "tour": ""
+    },
+    {
+      "event": "Jo Cahow Hummingbird Team Challenge (CEP Charity - Not Rated)",
+      "event_key": "jo-cahow-hummingbird-team-challenge-cep-charity-",
+      "month": "Apr",
+      "place": 9,
       "tier": "XC",
       "tour": ""
     },
@@ -48983,6 +49359,14 @@
   "landen-carver": [],
   "landis-nelson": [],
   "landon-brooks": [
+    {
+      "event": "Traveling Chains PR and Go Throw Presents Playa Lucia Open '26 po",
+      "event_key": "traveling-chains-pr-and-go-throw-presents-playa-",
+      "month": "Dec",
+      "place": 18,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "Apple Harvest at Meadowbrook Orchards",
       "event_key": "apple-harvest-at-meadowbrook-orchards",
@@ -56917,6 +57301,14 @@
       "tour": ""
     },
     {
+      "event": "Moccasin Lake Open powered by Climo Disc Golf",
+      "event_key": "moccasin-lake-open-powered-by-climo-disc-golf",
+      "month": "Nov",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "The 2026 Lake County Trailblazer Sponsored by Dynamic Discs",
       "event_key": "the-2026-lake-county-trailblazer-sponsored-by-dy",
       "month": "Nov",
@@ -59827,6 +60219,14 @@
   "natalie-berg-268900": [],
   "nate-corder": [
     {
+      "event": "6th Annual FOX TROT \"JAM-CAL FAREWELL\" by ONESTAR",
+      "event_key": "6th-annual-fox-trot-jam-cal-farewell-by-onestar",
+      "month": "Dec",
+      "place": 6,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "2026 PDGA Professional Disc Golf World Championships presented by",
       "event_key": "2026-pdga-professional-disc-golf-world-champions",
       "month": "Aug",
@@ -61940,11 +62340,27 @@
   ],
   "nid-ovathanasin": [
     {
+      "event": "2026 Gulf Coast Garage Sale Presented by Dynamic Discs",
+      "event_key": "2026-gulf-coast-garage-sale-presented-by-dynamic",
+      "month": "Dec",
+      "place": 18,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "Snake & Lake 2026 Presented by the Sarasota Sky Pilots",
       "event_key": "snake-lake-2026-presented-by-the-sarasota-sky-pi",
       "month": "Dec",
       "place": 1,
       "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Moccasin Lake Open powered by Climo Disc Golf",
+      "event_key": "moccasin-lake-open-powered-by-climo-disc-golf",
+      "month": "Nov",
+      "place": 2,
+      "tier": "B",
       "tour": ""
     },
     {
@@ -64792,6 +65208,22 @@
   "parker-austin": [],
   "parker-welck": [
     {
+      "event": "Desert Oasis IV presented by Innova",
+      "event_key": "desert-oasis-iv-presented-by-innova",
+      "month": "Dec",
+      "place": 4,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "THE BIG ARM CHALLENGE",
+      "event_key": "the-big-arm-challenge",
+      "month": "Dec",
+      "place": 2,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "The EoS Fitness Fall Classic",
       "event_key": "the-eos-fitness-fall-classic",
       "month": "Nov",
@@ -65403,6 +65835,14 @@
     }
   ],
   "paul-oman": [
+    {
+      "event": "M\u00e9xico Tour - Abierto MX Cocoyoc 2026 invocado por Prodigy y Sha",
+      "event_key": "m-xico-tour-abierto-mx-cocoyoc-2026-invocado-por",
+      "month": "Dec",
+      "place": 2,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "2026 Charleston Classic Supported by Innova",
       "event_key": "2026-charleston-classic-supported-by-innova",
@@ -67525,6 +67965,22 @@
     }
   ],
   "rebecca-minnick": [
+    {
+      "event": "2026 Gulf Coast Garage Sale Presented by Dynamic Discs",
+      "event_key": "2026-gulf-coast-garage-sale-presented-by-dynamic",
+      "month": "Dec",
+      "place": 1,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "Second Sur Clasico",
+      "event_key": "second-sur-clasico",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "Traveling Chains PR and Go Throw Presents Playa Lucia Open '26 po",
       "event_key": "traveling-chains-pr-and-go-throw-presents-playa-",
@@ -71139,6 +71595,38 @@
   ],
   "scott-adams": [
     {
+      "event": "Blackhawk WinterFlight",
+      "event_key": "blackhawk-winterflight",
+      "month": "Dec",
+      "place": 5,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Safari Smiles Winter Classic",
+      "event_key": "safari-smiles-winter-classic",
+      "month": "Dec",
+      "place": 2,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "2026 BigFoot Finale - Chupacabra Cup - Powered by Prodigy Disc",
+      "event_key": "2026-bigfoot-finale-chupacabra-cup-powered-by-pr",
+      "month": "Dec",
+      "place": 7,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "2nd Annual Rogers Railway Open Presented by Meridian and Armory D",
+      "event_key": "2nd-annual-rogers-railway-open-presented-by-meri",
+      "month": "Dec",
+      "place": 4,
+      "tier": "B",
+      "tour": ""
+    },
+    {
       "event": "Turkey Hangover",
       "event_key": "turkey-hangover",
       "month": "Nov",
@@ -71208,6 +71696,14 @@
       "month": "Sep",
       "place": 6,
       "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "Coral Fall Classic sponsored by Coral Swimming Pool Supply Co/pow",
+      "event_key": "coral-fall-classic-sponsored-by-coral-swimming-p",
+      "month": "Sep",
+      "place": 11,
+      "tier": "A",
       "tour": ""
     },
     {
@@ -71429,6 +71925,22 @@
   ],
   "scott-stokely": [
     {
+      "event": "Disc Golf Brasil Open 2026",
+      "event_key": "disc-golf-brasil-open-2026",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Paraguay Open Championship 2026 by discgolf.lat",
+      "event_key": "paraguay-open-championship-2026-by-discgolf-lat",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "Uruguay Open Championship 2026 by discgolf.lat",
       "event_key": "uruguay-open-championship-2026-by-discgolf-lat",
       "month": "Nov",
@@ -71454,6 +71966,14 @@
     }
   ],
   "scott-withers": [
+    {
+      "event": "SOWS 2026-2027 Tom Pearce West Pro Day",
+      "event_key": "sows-2026-2027-tom-pearce-west-pro-day",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "SOWS 2026-2027 Indian Mary Pro Day",
       "event_key": "sows-2026-2027-indian-mary-pro-day",
@@ -71945,6 +72465,14 @@
   "shelby-cowen": [],
   "sheliemae-lai": [
     {
+      "event": "Morley Field Course Championships - Pro Divisions",
+      "event_key": "morley-field-course-championships-pro-divisions",
+      "month": "Dec",
+      "place": 1,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "20th Annual Phoenix Ladies Open Presented by the Law Offices of P",
       "event_key": "20th-annual-phoenix-ladies-open-presented-by-the",
       "month": "Nov",
@@ -72180,6 +72708,22 @@
     }
   ],
   "sias-elmore": [
+    {
+      "event": "2026 California Disc Golf Series Invitational Championship - Spon",
+      "event_key": "2026-california-disc-golf-series-invitational-ch",
+      "month": "Dec",
+      "place": 8,
+      "tier": "A",
+      "tour": ""
+    },
+    {
+      "event": "SoCal Team Disc Golf Invitational 2026 Driven by Innova Champion",
+      "event_key": "socal-team-disc-golf-invitational-2026-driven-by",
+      "month": "Dec",
+      "place": 2,
+      "tier": "XC",
+      "tour": ""
+    },
     {
       "event": "Las Vegas Challenge presented by Innova",
       "event_key": "las-vegas-challenge-presented-by-innova",
@@ -74012,6 +74556,14 @@
   ],
   "stephen-becker": [
     {
+      "event": "Flexstravaganza Series #2 - Shepherdsville Disc Golf Course",
+      "event_key": "flexstravaganza-series-2-shepherdsville-disc-gol",
+      "month": "Dec",
+      "place": 2,
+      "tier": "C",
+      "tour": ""
+    },
+    {
       "event": "Flexstravaganza Series #1 - Highview Park Disc Golf Course",
       "event_key": "flexstravaganza-series-1-highview-park-disc-golf",
       "month": "Nov",
@@ -75165,6 +75717,14 @@
     }
   ],
   "taylor-coulam": [
+    {
+      "event": "Arctic Rose Rumble",
+      "event_key": "arctic-rose-rumble",
+      "month": "Dec",
+      "place": 7,
+      "tier": "C",
+      "tour": ""
+    },
     {
       "event": "All Day Disc Golf Presents the Downpour at Dabney",
       "event_key": "all-day-disc-golf-presents-the-downpour-at-dabne",
@@ -76869,6 +77429,14 @@
   ],
   "tim-denna": [
     {
+      "event": "2026 California Disc Golf Series Invitational Championship - Spon",
+      "event_key": "2026-california-disc-golf-series-invitational-ch",
+      "month": "Dec",
+      "place": 2,
+      "tier": "A",
+      "tour": ""
+    },
+    {
       "event": "Throwvember 2026 (CDGS event #13 - Presented by Innova)",
       "event_key": "throwvember-2026-cdgs-event-13-presented-by-inno",
       "month": "Nov",
@@ -77519,6 +78087,30 @@
     }
   ],
   "tom-shanley": [
+    {
+      "event": "Chain Reactions Winter Series #1 (Y6) @Eastway - Driven by INNOVA",
+      "event_key": "chain-reactions-winter-series-1-y6-eastway-drive",
+      "month": "Dec",
+      "place": 4,
+      "tier": "C",
+      "tour": ""
+    },
+    {
+      "event": "Wolfman Woods Open 2026 Presented By The Disc Office and KK & CO",
+      "event_key": "wolfman-woods-open-2026-presented-by-the-disc-of",
+      "month": "Dec",
+      "place": 5,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "The Fall Sting Open Presented by J.M. Painting & Remodeling LLC",
+      "event_key": "the-fall-sting-open-presented-by-j-m-painting-re",
+      "month": "Nov",
+      "place": 19,
+      "tier": "B",
+      "tour": ""
+    },
     {
       "event": "49er Showdown - Teams",
       "event_key": "49er-showdown-teams",
@@ -80530,6 +81122,22 @@
   ],
   "wynn-coggin": [],
   "xaelen-nash": [
+    {
+      "event": "Desert Oasis IV presented by Innova",
+      "event_key": "desert-oasis-iv-presented-by-innova",
+      "month": "Dec",
+      "place": 6,
+      "tier": "B",
+      "tour": ""
+    },
+    {
+      "event": "2026 California Disc Golf Series Invitational Championship - Spon",
+      "event_key": "2026-california-disc-golf-series-invitational-ch",
+      "month": "Dec",
+      "place": 1,
+      "tier": "A",
+      "tour": ""
+    },
     {
       "event": "2026 SoCal Championships Presented by Innova & Legacy - Pros",
       "event_key": "2026-socal-championships-presented-by-innova-leg",
